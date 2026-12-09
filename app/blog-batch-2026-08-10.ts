@@ -45,7 +45,6 @@ const batchBlogPublishedDates: Record<string, string> = {
   'philippines-operations-shift-handoff': '2026-08-10',
   'philippines-outsourcing-access-review': '2026-08-10',
   'philippines-support-team-feedback-loop': '2026-08-10',
-  'philippines-team-training-plan': '2026-08-10',
   'philippines-virtual-assistant-task-design': '2026-08-10',
   'remote-team-capacity-planning': '2026-08-10',
   'remote-team-documentation-standards': '2026-08-10',

@@ -4,19 +4,19 @@ export const retiredBlogSlugs = new Set([
   "offshore-account-change-support",
   "offshore-accounts-payable-duplicate-invoice-check",
   "offshore-accounts-receivable-follow-up",
-  "offshore-admin-board-meeting-action-register",
+
   "offshore-admin-calendar-decision-log",
   "offshore-admin-contract-obligation-calendar-review",
   "offshore-admin-contract-signature-status-register",
-  "offshore-admin-customer-onboarding-document-chase",
+
   "offshore-admin-customer-reference-request-coordination",
   "offshore-admin-data-export-request-intake",
   "offshore-admin-document-retention-map",
   "offshore-admin-inbox-triage",
-  "offshore-admin-invoice-approval-delegation-register",
+
   "offshore-admin-recruitment-interview-scheduling-control",
   "offshore-admin-support-approval-routing",
-  "offshore-admin-support-calendar-dependency-map",
+
   "offshore-admin-support-document-intake-map",
   "offshore-admin-support-remote-onboarding",
   "offshore-admin-support-renewal-tracker-controls",
@@ -24,21 +24,21 @@ export const retiredBlogSlugs = new Set([
   "offshore-admin-support-travel-coordination-boundaries",
   "offshore-bookkeeping-close-checklist",
   "offshore-calendar-management-rules",
-  "offshore-chargeback-evidence-assembly",
+
   "offshore-construction-project-admin",
-  "offshore-construction-rfi-administration",
+
   "offshore-contract-obligation-register-maintenance",
   "offshore-contractor-invoice-packet-review",
   "offshore-credential-expiry-review-routine",
   "offshore-crm-cleanup-process",
-  "offshore-crm-consent-record-cleanup",
+
   "offshore-crm-data-cleanup-quality-plan",
   "offshore-crm-record-stewardship",
   "offshore-customer-address-change-queue",
-  "offshore-customer-document-expiry-reminders",
+
   "offshore-customer-onboarding-support",
-  "offshore-customer-refund-evidence-pack",
-  "offshore-customer-refund-evidence-packet",
+
+
   "offshore-customer-support-channel-routing",
   "offshore-customer-support-delivery-instruction-change",
   "offshore-customer-support-escalation-context",
@@ -63,31 +63,31 @@ export const retiredBlogSlugs = new Set([
   "offshore-document-indexing",
   "offshore-document-processing-checklist",
   "offshore-donation-processing-reconciliation",
-  "offshore-ecommerce-catalog-change-control",
+
   "offshore-employee-records-change-intake",
   "offshore-event-registration-support",
   "offshore-event-registration-support-process",
   "offshore-facilities-service-desk",
   "offshore-finance-support-cash-application-exceptions",
-  "offshore-food-delivery-menu-operations",
+
   "offshore-foundation-grant-file-review",
   "offshore-helpdesk-symptom-capture",
-  "offshore-hr-administration-leave-record-precheck",
+
   "offshore-hr-file-administration",
   "offshore-inbox-management-playbook",
   "offshore-insurance-claim-intake-review",
   "offshore-insurance-claim-intake-support",
   "offshore-insurance-document-intake",
-  "offshore-inventory-discrepancy-triage-guide",
+
   "offshore-invoice-dispute-intake-lane",
   "offshore-invoice-follow-up-controls",
-  "offshore-knowledge-base-broken-link-review",
+
   "offshore-knowledge-base-maintenance",
   "offshore-knowledge-base-maintenance-routine",
   "offshore-lead-research-workflow",
   "offshore-legal-hold-administration-support",
-  "offshore-legal-intake-conflict-check-prep",
-  "offshore-legal-matter-billing-precheck",
+
+
   "offshore-logistics-delivery-proof-review",
   "offshore-logistics-tracking-desk",
   "offshore-marketplace-listing-moderation-checklist",
@@ -96,32 +96,32 @@ export const retiredBlogSlugs = new Set([
   "offshore-membership-administration",
   "offshore-operations-access-recertification",
   "offshore-operations-access-recertification-review",
-  "offshore-operations-api-credential-rotation-register",
+
   "offshore-operations-approval-evidence-matrix",
   "offshore-operations-backlog-aging-review",
   "offshore-operations-change-control-record",
   "offshore-operations-change-release",
-  "offshore-operations-client-data-import-readiness-check",
-  "offshore-operations-crm-field-mapping-change-review",
-  "offshore-operations-customer-data-sync-exception-queue",
+
+
+
   "offshore-operations-cutover-readiness",
   "offshore-operations-daily-startup-control",
-  "offshore-operations-domain-renewal-ownership-register",
+
   "offshore-operations-escalation-path-design",
   "offshore-operations-exception-queue-triage",
   "offshore-operations-handoff-acceptance-log",
   "offshore-operations-intake-quality-gates",
   "offshore-operations-intake-source-register",
-  "offshore-operations-knowledge-base-retirement-control",
+
   "offshore-operations-knowledge-transfer-playbook",
   "offshore-operations-launch-readiness-review",
-  "offshore-operations-maintenance-window-customer-notice-check",
-  "offshore-operations-marketplace-listing-suppression-triage",
-  "offshore-operations-purchase-order-closure-check",
+
+
+
   "offshore-operations-quality-review-cadence",
   "offshore-operations-queue-capacity-signal",
   "offshore-operations-recurring-task-calendar-audit",
-  "offshore-operations-refund-queue-reconciliation",
+
   "offshore-operations-saas-renewal-seat-reconciliation",
   "offshore-operations-source-of-truth-map",
   "offshore-operations-subscription-renewal-notice-audit",
@@ -136,9 +136,9 @@ export const retiredBlogSlugs = new Set([
   "offshore-operations-user-deprovisioning-completion-audit",
   "offshore-operations-vendor-certificate-expiry-tracker",
   "offshore-operations-vendor-evidence-chase",
-  "offshore-operations-vendor-insurance-expiry-tracker",
-  "offshore-operations-warehouse-cycle-count-exception-log",
-  "offshore-operations-webhook-failure-replay-control",
+
+
+
   "offshore-operations-weekly-decision-brief",
   "offshore-operations-work-queue-ownership",
   "offshore-operations-workflow-mapping",
@@ -159,28 +159,28 @@ export const retiredBlogSlugs = new Set([
   "offshore-personnel-change-records",
   "offshore-podcast-production-coordination",
   "offshore-product-catalog-image-qa",
-  "offshore-product-return-intake-procedure",
+
   "offshore-property-guest-support",
   "offshore-property-maintenance-dispatch-triage",
-  "offshore-property-maintenance-work-order-control",
+
   "offshore-purchase-order-administration",
-  "offshore-purchase-order-administration-guide",
+
   "offshore-purchase-order-change-queue",
   "offshore-purchase-request-routing",
   "offshore-qa-calibration-meeting",
-  "offshore-quality-assurance-defect-severity-calibration",
+
   "offshore-real-estate-lead-coordination",
   "offshore-recruiting-interview-scheduling-sop",
   "offshore-recruiting-sourcing-support",
   "offshore-reporting-currency-conversion-control-review",
-  "offshore-reporting-currency-conversion-source-check",
+
   "offshore-reporting-customer-master-duplicate-review",
   "offshore-reporting-dashboard-requirements",
   "offshore-reporting-duplicate-customer-count-audit",
   "offshore-reporting-inventory-negative-balance-review",
   "offshore-reporting-late-data-cutoff-calendar",
   "offshore-reporting-prior-period-adjustment-register",
-  "offshore-reporting-product-return-cohort-validation",
+
   "offshore-reporting-qa-denominator-control",
   "offshore-reporting-qa-late-data-treatment",
   "offshore-reporting-qa-source-reconciliation",
@@ -196,12 +196,12 @@ export const retiredBlogSlugs = new Set([
   "offshore-saas-trial-conversion-administration",
   "offshore-saas-user-access-request-intake",
   "offshore-saas-user-access-request-queue",
-  "offshore-sales-demo-scheduling-workflow",
+
   "offshore-sales-operations-handoff",
   "offshore-sales-proposal-production-handoff",
   "offshore-shared-inbox-duplicate-reply-control",
   "offshore-student-record-intake",
-  "offshore-subscription-cancellation-desk",
+
   "offshore-supplier-file-completeness",
   "offshore-support-coaching-evidence",
   "offshore-support-escalation-severity-ladder",
@@ -210,12 +210,12 @@ export const retiredBlogSlugs = new Set([
   "offshore-survey-response-coding",
   "offshore-team-handoff-workflow",
   "offshore-training-attendance-reconciliation",
-  "offshore-training-session-administration",
+
   "offshore-vendor-follow-up",
   "offshore-vendor-follow-up-evidence",
   "offshore-vendor-follow-up-process",
   "offshore-vendor-onboarding-document-checklist",
-  "offshore-warranty-claim-evidence-review",
+
   "offshore-webinar-operations-runbook",
   "offshore-webinar-registration-support",
   "outsourced-content-brief-process",
@@ -226,18 +226,18 @@ export const retiredBlogSlugs = new Set([
   "outsourced-social-media-moderation-rules",
   "outsourcing-operations-reporting",
   "outsourcing-process-exception-log",
-  "philippines-accounts-payable-duplicate-invoice-screen",
-  "philippines-accounts-receivable-follow-up-workflow",
+
+
   "philippines-accounts-receivable-remittance-matching-review",
   "philippines-admin-candidate-interview-record-audit",
   "philippines-admin-certificate-expiry-evidence-tracker",
   "philippines-admin-contract-signature-status-register",
-  "philippines-admin-customer-consent-record-reconciliation",
+
   "philippines-admin-employee-training-attendance-register",
   "philippines-admin-expense-receipt-completeness-check",
   "philippines-admin-policy-acknowledgment-gap-review",
   "philippines-admin-quality-review",
-  "philippines-admin-records-disposal-hold-check",
+
   "philippines-admin-shared-mailbox-retention-review",
   "philippines-admin-support-approval-packet-audit",
   "philippines-admin-support-approval-packet-quality",
@@ -253,8 +253,8 @@ export const retiredBlogSlugs = new Set([
   "philippines-admin-support-renewal-calendar-control",
   "philippines-admin-training-completion-evidence-audit",
   "philippines-admin-translation-version-handoff-register",
-  "philippines-admin-travel-itinerary-change-control",
-  "philippines-appointment-confirmation-queue-playbook",
+
+
   "philippines-appointment-setting-workflow",
   "philippines-assistant-weekly-review",
   "philippines-back-office-service-levels",
@@ -265,45 +265,45 @@ export const retiredBlogSlugs = new Set([
   "philippines-clinic-appointment-administration",
   "philippines-clinic-appointment-coordination",
   "philippines-commerce-return-casework",
-  "philippines-content-localization-handoff",
-  "philippines-content-operations-approval-routing",
-  "philippines-customer-feedback-coding",
+
+
+
   "philippines-customer-identity-verification-desk",
   "philippines-customer-refund-escalation-matrix",
   "philippines-customer-renewal-briefs",
   "philippines-customer-review-response-workflow",
   "philippines-customer-support-account-email-change-intake",
   "philippines-customer-support-account-email-change-review",
-  "philippines-customer-support-appointment-no-show-follow-up",
+
   "philippines-customer-support-authorized-user-removal",
   "philippines-customer-support-backorder-update-queue",
   "philippines-customer-support-callback-promises",
   "philippines-customer-support-cancellation-request-intake",
-  "philippines-customer-support-chargeback-evidence-packet",
+
   "philippines-customer-support-delivery-address-correction-intake",
-  "philippines-customer-support-device-trust-reset-intake",
+
   "philippines-customer-support-email-suppression-release-review",
   "philippines-customer-support-gift-card-balance-dispute",
   "philippines-customer-support-identity-check-boundaries",
-  "philippines-customer-support-invoice-recipient-change-request",
+
   "philippines-customer-support-knowledge-base",
   "philippines-customer-support-loyalty-points-adjustment-review",
-  "philippines-customer-support-loyalty-points-discrepancy-intake",
+
   "philippines-customer-support-order-cancellation-cutoff-check",
   "philippines-customer-support-queue-priority",
-  "philippines-customer-support-refund-destination-verification",
+
   "philippines-customer-support-reopen-prevention",
   "philippines-customer-support-reopened-case-analysis",
   "philippines-customer-support-reopened-case-review",
   "philippines-customer-support-shift-handoff",
-  "philippines-customer-support-subscription-seat-removal-intake",
+
   "philippines-customer-support-tax-document-delivery-request",
   "philippines-customer-support-tone-guide",
   "philippines-customer-support-warranty-claim-intake",
   "philippines-data-entry-quality-checks",
   "philippines-digital-agency-client-coordination",
   "philippines-digital-library-tagging",
-  "philippines-donor-record-update-procedure",
+
   "philippines-ecommerce-catalog-change-control",
   "philippines-ecommerce-catalog-operations-checklist",
   "philippines-ecommerce-catalog-support",
@@ -315,11 +315,11 @@ export const retiredBlogSlugs = new Set([
   "philippines-expense-receipt-matching-routine",
   "philippines-expense-receipt-review",
   "philippines-facilities-maintenance-intake",
-  "philippines-facilities-maintenance-request-triage",
+
   "philippines-finance-reconciliation-support",
   "philippines-freight-document-exception-desk",
-  "philippines-freight-invoice-audit-prep",
-  "philippines-grant-reporting-calendar-desk",
+
+
   "philippines-hr-admin-workflow",
   "philippines-hr-interview-coordination",
   "philippines-inbox-triage",
@@ -331,20 +331,20 @@ export const retiredBlogSlugs = new Set([
   "philippines-invoice-mismatch-routing",
   "philippines-lead-research-briefs",
   "philippines-legal-intake-administration",
-  "philippines-loan-document-indexing-support",
+
   "philippines-logistics-exception-desk",
   "philippines-logistics-exception-desk-guide",
   "philippines-logistics-proof-of-delivery-exception-queue",
   "philippines-market-research-assistant-brief",
   "philippines-marketplace-catalog-review",
-  "philippines-marketplace-seller-case-triage",
-  "philippines-medical-appointment-recall-queue",
-  "philippines-medical-practice-admin-boundaries",
+
+
+
   "philippines-membership-record-support",
   "philippines-membership-renewal-support",
-  "philippines-membership-renewal-support-playbook",
+
   "philippines-month-end-reporting-support-calendar",
-  "philippines-nonprofit-donor-support",
+
   "philippines-offshore-customer-support-tone-calibration",
   "philippines-offshore-incident-handoff-drill",
   "philippines-offshore-invoice-processing-controls",
@@ -368,19 +368,19 @@ export const retiredBlogSlugs = new Set([
   "philippines-procurement-renewal-calendar-control",
   "philippines-product-return-intake-workflow",
   "philippines-product-sample-fulfillment-queue",
-  "philippines-project-coordination-dependency-register",
+
   "philippines-property-listing-change-control",
   "philippines-property-management-admin",
   "philippines-property-repair-request-routing",
   "philippines-purchase-order-acknowledgment-desk",
   "philippines-real-estate-listing-qa",
   "philippines-recruiting-coordinator-checklist",
-  "philippines-recruiting-interview-coordination",
+
   "philippines-remote-team-onboarding",
   "philippines-renewal-quote-data-preparation",
-  "philippines-reporting-dashboard-filter-regression-check",
-  "philippines-reporting-inventory-cycle-count-variance-packet",
-  "philippines-reporting-manual-adjustment-evidence-log",
+
+
+
   "philippines-reporting-metric-definition-cards",
   "philippines-reporting-purchase-order-receipt-mismatch-review",
   "philippines-reporting-qa-exception-review",
@@ -390,14 +390,14 @@ export const retiredBlogSlugs = new Set([
   "philippines-reporting-qa-reconciliation-ownership",
   "philippines-reporting-qa-source-change-log",
   "philippines-reporting-reconciliation-controls",
-  "philippines-reporting-sla-pause-reason-audit",
+
   "philippines-reporting-source-file-arrival-control",
   "philippines-returns-coordination",
   "philippines-returns-warehouse-exception-board",
   "philippines-revenue-operations-crm-stage-audit",
   "philippines-role-access-recertification",
   "philippines-sales-demo-follow-up-administration",
-  "philippines-service-appointment-confirmation-workflow",
+
   "philippines-shared-inbox-attachment-review",
   "philippines-shipment-delay-escalation",
   "philippines-staffing-escalation-rules",
@@ -406,7 +406,7 @@ export const retiredBlogSlugs = new Set([
   "philippines-supply-chain-data-cleanup",
   "philippines-support-team-feedback-loop",
   "philippines-team-communication-rhythm",
-  "philippines-team-training-plan",
+
   "philippines-technical-documentation-support",
   "philippines-technical-support-bug-escalation",
   "philippines-travel-expense-audit-precheck",
@@ -414,11 +414,11 @@ export const retiredBlogSlugs = new Set([
   "philippines-travel-operations-support",
   "philippines-vehicle-service-desk",
   "philippines-vendor-insurance-certificate-tracking",
-  "philippines-vendor-onboarding-document-check",
+
   "philippines-vendor-onboarding-document-desk",
   "philippines-virtual-assistant-task-design",
   "philippines-warranty-claim-document-check",
-  "philippines-warranty-registration-review",
+
   "remote-team-backup-coverage-plan",
   "remote-team-capacity-planning",
   "remote-team-coverage-planning",
@@ -431,28 +431,28 @@ export const retiredBlogSlugs = new Set([
 
 export const retiredResearchSlugs = new Set([
   "offshore-accounts-payable-approval-chain-integrity-research",
-  "offshore-accounts-payable-invoice-approval-segregation-study",
-  "offshore-approval-latency-operating-analysis",
+
+
   "offshore-calendar-request-quality-study",
-  "offshore-crm-lifecycle-stage-provenance-study",
-  "offshore-customer-cancellation-instruction-fidelity-research",
-  "offshore-customer-record-correction-reversal-study",
-  "offshore-data-retention-disposition-evidence-research",
-  "offshore-data-retention-exit-readiness-research",
-  "offshore-data-subject-request-identity-routing-research",
+
+
+
+
+
+
   "offshore-escalation-packet-completeness-analysis",
-  "offshore-exception-recurrence-analysis",
+
   "offshore-exception-return-loop-analysis",
-  "offshore-exception-taxonomy-reliability",
+
   "offshore-first-pass-yield-analysis",
   "offshore-handoff-information-loss-research",
   "offshore-handoff-reliability-study",
   "offshore-hr-record-completeness-review",
   "offshore-knowledge-article-staleness-study",
-  "offshore-knowledge-change-adoption-research",
-  "offshore-marketing-consent-suppression-integrity-study",
-  "offshore-marketing-suppression-list-change-evidence-research",
-  "offshore-month-end-close-evidence-completeness-study",
+
+
+
+
   "offshore-operations-access-governance-research",
   "offshore-operations-access-observability",
   "offshore-operations-approval-dependency-measurement",
@@ -470,45 +470,45 @@ export const retiredResearchSlugs = new Set([
   "offshore-publishing-qa-study",
   "offshore-purchase-order-match-review",
   "offshore-quality-sample-selection-review",
-  "offshore-queue-aging-distribution-study",
+
   "offshore-queue-duplicate-work-detection-research",
-  "offshore-queue-interruption-cost-study",
+
   "offshore-queue-reopen-rate-study",
-  "offshore-rework-cause-coding-study",
-  "offshore-role-pilot-evidence-framework",
+
+
   "offshore-service-recovery-handoff-evidence-study",
   "offshore-source-version-error-review",
   "offshore-subscription-record-reconciliation",
   "offshore-support-escalation-reversal-analysis",
   "offshore-support-handoff-completeness-evidence",
   "offshore-support-quality-study",
-  "offshore-unapplied-cash-resolution-evidence-study",
+
   "offshore-vendor-sla-breach-evidence-readiness-research",
   "offshore-work-queue-interruption-cost-study",
-  "offshore-work-sampling-review-design-study",
+
   "outsourcing-coverage-planning-study",
   "outsourcing-review-sampling-study",
   "philippine-digital-economy-workforce-planning-2026",
   "philippines-admin-access-offboarding-checklist",
   "philippines-back-office-queue-design",
-  "philippines-bank-reconciliation-exception-provenance-study",
+
   "philippines-content-research-source-traceability",
   "philippines-crm-access-review-routine",
-  "philippines-crm-duplicate-account-merge-readiness-study",
+
   "philippines-cross-border-data-contract-controls-2026",
-  "philippines-customer-complaint-reason-code-consistency-research",
+
   "philippines-customer-data-minimization-workflow",
-  "philippines-customer-refund-escalation-packet-study",
+
   "philippines-customer-service-quality-sampling",
   "philippines-customer-support-approval-matrix",
   "philippines-customer-support-handoff-benchmark",
-  "philippines-customer-support-refund-authority-boundary-study",
+
   "philippines-data-management-quality-review",
   "philippines-document-review-provenance-checklist",
-  "philippines-employee-offboarding-evidence-continuity-study",
+
   "philippines-finance-operations-segregation",
   "philippines-invoice-processing-control-map",
-  "philippines-marketing-operations-content-governance",
+
   "philippines-offshore-access-removal-timing",
   "philippines-offshore-access-review",
   "philippines-offshore-approval-boundary-testing",
@@ -524,7 +524,7 @@ export const retiredResearchSlugs = new Set([
   "philippines-offshore-content-rights-metadata-review",
   "philippines-offshore-credential-sharing-risk",
   "philippines-offshore-crm-duplicate-resolution",
-  "philippines-offshore-crm-lead-routing-integrity-research",
+
   "philippines-offshore-customer-data-retention",
   "philippines-offshore-customer-identity-verification",
   "philippines-offshore-customer-language-escalation",
@@ -533,25 +533,25 @@ export const retiredResearchSlugs = new Set([
   "philippines-offshore-data-minimization",
   "philippines-offshore-decision-rights-mapping",
   "philippines-offshore-email-escalation-analysis",
-  "philippines-offshore-escalation-packet-retrievability-study",
+
   "philippines-offshore-escalation-routing-study",
   "philippines-offshore-evidence-retention-boundaries",
   "philippines-offshore-exception-escalation",
   "philippines-offshore-handoff-rework-analysis",
   "philippines-offshore-hr-document-change-control",
-  "philippines-offshore-instruction-comprehension-test",
+
   "philippines-offshore-instruction-drift-review",
-  "philippines-offshore-instruction-example-boundary-test",
+
   "philippines-offshore-invoice-exception-analysis",
   "philippines-offshore-knowledge-base-findability",
   "philippines-offshore-logistics-exception-cohorts",
   "philippines-offshore-logistics-proof-of-delivery-review",
-  "philippines-offshore-manager-review-sampling-bias",
+
   "philippines-offshore-operator-readiness-gate",
   "philippines-offshore-owner-wait-time-analysis",
   "philippines-offshore-patient-appointment-intake",
   "philippines-offshore-permission-creep-study",
-  "philippines-offshore-policy-exception-aging-analysis",
+
   "philippines-offshore-property-inquiry-routing",
   "philippines-offshore-publishing-source-traceability",
   "philippines-offshore-qa-sample-drift",
@@ -565,22 +565,22 @@ export const retiredResearchSlugs = new Set([
   "philippines-offshore-research-handoff-loss",
   "philippines-offshore-research-queue-sampling",
   "philippines-offshore-research-source-hierarchy",
-  "philippines-offshore-returns-evidence-analysis",
-  "philippines-offshore-reviewer-agreement-analysis",
+
+
   "philippines-offshore-rework-cause-analysis",
   "philippines-offshore-rework-loop-measurement",
-  "philippines-offshore-role-permission-drift-review",
+
   "philippines-offshore-schedule-change-handoff",
   "philippines-offshore-shift-coverage-variance",
-  "philippines-offshore-source-correction-log",
-  "philippines-offshore-source-version-control",
+
+
   "philippines-offshore-supplier-record-reconciliation",
   "philippines-offshore-support-knowledge-retrieval",
   "philippines-offshore-ticket-triage-consistency",
   "philippines-offshore-training-transfer-evidence",
   "philippines-offshore-translation-review-boundary",
   "philippines-offshore-vendor-due-diligence",
-  "philippines-offshore-vendor-master-duplicate-detection-study",
+
   "philippines-offshore-work-instruction-versioning",
   "philippines-offshore-work-queue-signal-integrity",
   "philippines-offshore-work-sample-validity",
@@ -591,34 +591,34 @@ export const retiredResearchSlugs = new Set([
   "philippines-operations-exception-register",
   "philippines-operations-weekly-review-agenda",
   "philippines-outsourcing-cost-study",
-  "philippines-outsourcing-minimum-access-validation",
+
   "philippines-outsourcing-processor-accountability-study",
   "philippines-outsourcing-workflow-change-control",
   "philippines-outsourcing-workflow-controls",
   "philippines-procurement-administration-controls",
   "philippines-procurement-vendor-record-hygiene",
-  "philippines-project-change-request-dependency-study",
+
   "philippines-project-coordination-remote-handoff",
-  "philippines-project-dependency-aging-escalation-research",
+
   "philippines-project-status-reporting-standard",
-  "philippines-purchase-requisition-evidence-completeness-study",
+
   "philippines-remote-operations-readiness",
   "philippines-remote-work-contingency-planning",
   "philippines-remote-work-sample-review-protocol",
   "philippines-research-brief-evidence-register",
   "philippines-revenue-operations-data-hygiene",
-  "philippines-saas-access-request-evidence-completeness-study",
+
   "philippines-shared-inbox-triage-controls",
   "philippines-shared-services-documentation-standard",
   "philippines-shift-handoff-completeness-test",
   "philippines-shift-handoff-context-loss-study",
-  "philippines-shift-overlap-handoff-study",
+
   "philippines-support-escalation-quality-metrics",
   "philippines-task-definition-acceptance-criteria",
   "philippines-technical-support-escalation-design",
-  "philippines-technical-support-incident-escalation-threshold-study",
+
   "philippines-technical-ticket-evidence-standard",
-  "philippines-training-example-coverage-review",
+
   "philippines-virtual-assistant-sop-readiness",
   "philippines-work-intake-definition-standard",
   "philippines-workflow-owner-accountability",
