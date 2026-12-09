@@ -16,7 +16,6 @@ const topics = [
   ['philippines-outsourcing-access-review', 'Philippines Outsourcing Access Review: A Monthly Checklist'],
   ['offshore-reporting-dashboard-requirements', 'Offshore Reporting Dashboard Requirements: Start With Decisions'],
   ['outsourcing-process-exception-log', 'Outsourcing Process Exception Log: Learn From the Work'],
-  ['philippines-team-training-plan', 'Philippines Team Training Plan: Build Practice Around Real Cases'],
   ['offshore-customer-onboarding-support', 'Offshore Customer Onboarding Support: Define the Handoff'],
   ['remote-team-meeting-agenda', 'Remote Team Meeting Agenda: Keep Operating Reviews Useful'],
   ['philippines-admin-quality-review', 'Philippines Admin Quality Review: Sample Work Without Micromanaging'],
