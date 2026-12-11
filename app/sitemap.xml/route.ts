@@ -1,3 +1,4 @@
+import studioServices from '../studio-data.json';
 import { allBlogPosts, site } from '../data';
 import { fleetServices, researchPosts, postsPerPage } from '../fleet-data';
 
@@ -14,7 +15,7 @@ export function GET() {
     '/privacy',
     '/terms',
     '/cancellation-policy',
-    ...fleetServices.map((service) => `/services/${service.slug}`),
+    ...fleetServices.map((service) => `/services/${service.slug}`), ...studioServices.services.map((service) => `/services/${service.slug}`),
     ...allBlogPosts.map((post) => `/blog/${post.slug}`),
     ...Array.from({ length: Math.max(0, pages - 1) }, (_, index) => `/blog/page/${index + 2}`),
     ...researchPosts.map((post) => `/research/${post.slug}`),

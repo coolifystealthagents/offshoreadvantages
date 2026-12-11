@@ -10,7 +10,7 @@
   "serviceHeading": "Find the right work to hand over.",
   "storyHeading": "The advantage begins with a better brief.",
   "story": "An offshore role works best when the everyday details are understood before hiring starts. We help turn scattered responsibilities into a considered support role: a useful output, an agreed handoff, and a person who can answer the difficult questions.",
-  "contact": "Let\u2019s find your next advantage.",
+  "contact": "Let’s find your next advantage.",
   "close": "Make room for what comes next.",
   "footer": "Practical offshore staffing support for leaders building thoughtful, well-managed teams in the Philippines.",
   "words": [
@@ -134,7 +134,9 @@
       "scope": [
         "Organize financial source documents and check required information before review.",
         "Maintain receivables or payables follow-up queues using approved status rules.",
-        "Prepare reconciliations and exception records for the authorized finance reviewer."
+        "Prepare reconciliations and exception records for the authorized finance reviewer.",
+        "Prepare accounts receivable aging, cash status, and approved reminder queues.",
+        "Prepare payroll input checks, register comparisons and reconciliations for the authorized payroll owner."
       ],
       "inputs": [
         "Representative requests and completed examples from your current finance operations support workflow.",
@@ -162,9 +164,20 @@
       ],
       "scenarios": [
         "A request arrives with incomplete information. The finance operations support record stays open with the missing field identified, a follow-up assigned, and the source attached. Your manager can see why it is waiting instead of treating the item as finished.",
-        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward."
+        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward.",
+        "A customer reports a partial payment. Record the stated amount separately from verified cash received and give the AR reviewer the installment detail, invoice reference, and next action.",
+        "A timesheet amendment arrives after cutoff. Record it against the correct pay period, flag it to payroll and keep release ownership visible."
       ],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "What belongs in an AR follow-up queue?",
+          "answer": "Include the open amount, approved message cadence, dispute owner, promised dates and verified cash status. Finance controls settlement terms and collection decisions."
+        },
+        {
+          "question": "Which payroll tasks can be supported?",
+          "answer": "Prepare approved hours and deductions inputs, compare the register with source records and document exceptions. Confirm the systems and approval route during scope. Your payroll owner approves changes, filings and release."
+        }
+      ],
       "related": [],
       "image": "/studio-20261113/finance-operations-support.webp",
       "alt": "Professional man working on laptop with documents and cash on table in a modern office setting.",
@@ -179,7 +192,8 @@
       "scope": [
         "Maintain CRM records, activity notes, and assigned follow-up dates.",
         "Prepare pipeline administration reports using your approved definitions.",
-        "Flag incomplete opportunity records and conflicting handoffs for the sales owner."
+        "Flag incomplete opportunity records and conflicting handoffs for the sales owner.",
+        "Coordinate approved SDR outreach, contact qualification, and CRM handoffs."
       ],
       "inputs": [
         "Representative requests and completed examples from your current revenue operations support workflow.",
@@ -207,9 +221,15 @@
       ],
       "scenarios": [
         "A request arrives with incomplete information. The revenue operations support record stays open with the missing field identified, a follow-up assigned, and the source attached. Your manager can see why it is waiting instead of treating the item as finished.",
-        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward."
+        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward.",
+        "An inbound response fits the profile but asks for a contractual exception. Record the fit and question, then hand it to the sales owner before any commitment."
       ],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "How is an outreach team reviewed?",
+          "answer": "Check permissioned list sources, outcomes, qualification evidence and accepted handoffs. Your sales lead defines targets and owns offers, messaging and commercial decisions."
+        }
+      ],
       "related": [],
       "image": "/studio-20261113/revenue-operations-support.webp",
       "alt": "Three professionals engaged in a productive office discussion, exchanging documents and ideas.",
@@ -224,7 +244,11 @@
       "scope": [
         "Organize purchase requests, vendor documents, and approval evidence.",
         "Follow up on missing quotation or delivery information within your instructions.",
-        "Prepare an exception list without selecting vendors or committing expenditure."
+        "Prepare an exception list without selecting vendors or committing expenditure.",
+        "Organize direct materials and indirect spend requests under documented category rules.",
+        "Prepare normalized spend analysis with date, units, currency and classification evidence.",
+        "Document procure-to-pay exceptions where a requisition, purchase order, receipt or invoice loses its owner.",
+        "Maintain supplier service-level data and document source evidence for reported failure costs."
       ],
       "inputs": [
         "Representative requests and completed examples from your current procurement administration workflow.",
@@ -252,9 +276,30 @@
       ],
       "scenarios": [
         "A request arrives with incomplete information. The procurement administration record stays open with the missing field identified, a follow-up assigned, and the source attached. Your manager can see why it is waiting instead of treating the item as finished.",
-        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward."
+        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward.",
+        "A site requests both a replacement component and office supplies. Preserve the part specification and lead time separately from the office catalog reference so the buyer can compare appropriate quotes.",
+        "One supplier appears under several subsidiaries. Keep supplier IDs linked, standardize the category under approved rules and give the owner a reviewable baseline before comparing periods.",
+        "Invoices repeatedly fail because a supplier uses an obsolete item code. Count the examples and link the approved catalog version, then give purchasing and AP the decision required.",
+        "A missed delivery required internal overtime. Capture the shipment, confirmed incident, approved labor source and assumptions separately so the manager can review the actual cost."
       ],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "How do direct and indirect sourcing differ in the workflow?",
+          "answer": "Use different required fields and approved supplier lists where applicable. The buyer decides suppliers and terms for both."
+        },
+        {
+          "question": "Can you estimate purchasing savings?",
+          "answer": "The analyst prepares comparable rates, paid spend and documented assumptions. Procurement approves how savings are defined and confirms what was realized."
+        },
+        {
+          "question": "What can process improvement support deliver?",
+          "answer": "A current workflow, invoice exception evidence, approved term and catalog references, and a review queue of proposed changes. Policy and financial terms stay with your owners."
+        },
+        {
+          "question": "How do you calculate supplier failure cost?",
+          "answer": "Agree allowed cost categories and sources with finance first. The specialist links invoices or time records and flags estimates separately from approved costs."
+        }
+      ],
       "related": [],
       "image": "/studio-20261113/procurement-administration.webp",
       "alt": "Two professionals working together in a modern office setting, discussing documents.",
@@ -314,7 +359,9 @@
       "scope": [
         "Maintain campaign calendars, asset registers, and approved publishing queues.",
         "Prepare reporting inputs and check campaign records against agreed definitions.",
-        "Coordinate content handoffs while your team retains strategy and final approval."
+        "Coordinate content handoffs while your team retains strategy and final approval.",
+        "Maintain an approved social calendar, published-post log, and community response queue.",
+        "Maintain keyword and on-page review worklists and capture dated SEO reporting."
       ],
       "inputs": [
         "Representative requests and completed examples from your current marketing operations support workflow.",
@@ -342,9 +389,20 @@
       ],
       "scenarios": [
         "A request arrives with incomplete information. The marketing operations support record stays open with the missing field identified, a follow-up assigned, and the source attached. Your manager can see why it is waiting instead of treating the item as finished.",
-        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward."
+        "An item does not match the approved examples. The support professional prepares the relevant context and routes it to your named owner. The decision is recorded in the same workflow so the next handoff carries the answer forward.",
+        "A scheduled post conflicts with a new product announcement. Point the owner to the calendar and approval record, hold the post and capture the approved revision.",
+        "A content group proposes a title change on a high-traffic page. Give the owner the affected URL, proposed edit, baseline page and tracking entry before publication."
       ],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "Who approves social posts and community replies?",
+          "answer": "Marketing approves brand language, timing and posts. The team can schedule approved content and route questions that require policy or account decisions."
+        },
+        {
+          "question": "Can the service support SEO execution?",
+          "answer": "Scope keyword research, on-page edits and reporting around authorized tools and published instructions. Your owner approves strategy, pricing of the engagement, and changes before release."
+        }
+      ],
       "related": [],
       "image": "/studio-20261113/marketing-operations-support.webp",
       "alt": "Two colleagues engaged in a focused discussion in a modern office setting with plants and documents.",
@@ -484,6 +542,243 @@
       "image": "/studio-20261113/back-office-quality-review.webp",
       "alt": "Two women collaborating in an office setting, focusing on documents.",
       "position": "50% 45%"
+    },
+    {
+      "slug": "offshore-customer-satisfaction-survey-administration",
+      "title": "Customer Survey and Feedback Support",
+      "description": "Run approved customer surveys and organize feedback into a traceable response file and action queue.",
+      "serviceDescription": "Run approved customer surveys and organize feedback into a traceable response file and action queue.",
+      "intro": "Feedback from surveys and support inboxes can describe the same issue with different words. Retain the source and question version, use agreed categories, and count customers or responses consistently.",
+      "audience": "Customer operations teams with permissioned contact records and an owner for survey design and follow-up.",
+      "scope": [
+        "Build or stage approved questions in the authorized tool.",
+        "Distribute by approved email or phone channel and track outcomes.",
+        "Clean response records, apply documented tags and route urgent cases."
+      ],
+      "inputs": [
+        "Survey wording, contact list and permitted channels",
+        "Source and tagging map",
+        "Reporting dates and escalation owner"
+      ],
+      "outputs": [
+        "Distribution, response and contact log",
+        "Clean response file with source references",
+        "Theme and follow-up report with denominators and unresolved cases"
+      ],
+      "workflow": [
+        "Confirm the survey version and released audience.",
+        "Collect responses and link duplicates or incomplete replies.",
+        "Summarize themes, document how responses were counted and route individual concerns."
+      ],
+      "controls": [
+        "Compare status totals with the source channel.",
+        "Sample tags against the original language.",
+        "Separate verbatim concerns from analytical interpretation."
+      ],
+      "boundaries": [
+        "Your customer lead approves audience, questions and external claims.",
+        "Authorized owners approve remedies, policy changes and outreach exceptions."
+      ],
+      "scenarios": [
+        "A customer reports the same delivery issue in a survey and a support ticket. Link both records and preserve the customer’s original wording, then give the service owner the escalation and source references.",
+        "Two survey versions have different wording. Keep the results separate until your research owner decides whether a comparison is valid."
+      ],
+      "faqs": [
+        {
+          "question": "Can you follow up with customers who leave comments?",
+          "answer": "Use the approved contact preference and response templates. Route promises or unresolved complaints to the responsible owner."
+        },
+        {
+          "question": "What goes into a trend report?",
+          "answer": "Include the response count, time window, channels, theme definitions, common patterns and links to evidence. The lead decides which actions to prioritize."
+        }
+      ],
+      "related": [
+        "customer-experience-support",
+        "back-office-quality-review"
+      ],
+      "cta": "Scope your customer feedback workflow",
+      "alt": "Customer support professional speaking by phone beside a worklist",
+      "image": "/studio-20261113/offshore-customer-satisfaction-survey-administration.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "offshore-customer-onboarding-support",
+      "title": "Customer Onboarding Support",
+      "description": "Maintain a new-customer launch checklist with verified contact and account details, scheduled handoffs, and named owners.",
+      "serviceDescription": "Maintain a new-customer launch checklist with verified contact and account details, scheduled handoffs, and named owners.",
+      "intro": "A signed agreement rarely contains all setup details. Keep the commercial scope, verified account information, and outstanding setup tasks together so handoffs do not rely on email memory.",
+      "audience": "Service businesses with a defined sales-to-delivery handoff and approved customer verification rules.",
+      "scope": [
+        "Collect approved customer and account details.",
+        "Check records against the authorized source and request missing fields.",
+        "Coordinate meetings, access requests and launch dependencies."
+      ],
+      "inputs": [
+        "Approved customer intake form and signed scope",
+        "Setup checklist, CRM access and verification rules",
+        "Account, billing, and access approvers"
+      ],
+      "outputs": [
+        "New-customer record with source and approval status",
+        "Kickoff and access checklist",
+        "Open dependencies with due dates and handoff owners"
+      ],
+      "workflow": [
+        "Review the released deal and validate the customer record.",
+        "Map setup steps to owners and make dependencies visible.",
+        "Prepare the go-live handoff and track any incomplete items to resolution."
+      ],
+      "controls": [
+        "Distinguish verified contact data from unconfirmed changes.",
+        "Use the current onboarding template and versions.",
+        "Confirm that owners accept unresolved steps before launch."
+      ],
+      "boundaries": [
+        "Your account owner approves activation and scope changes.",
+        "Access and identity exceptions belong to designated administrators."
+      ],
+      "scenarios": [
+        "A contact asks to replace the billing administrator before activation. Keep the request pending and use the documented verifier before updating the record.",
+        "A launch meeting is booked before access is approved. Flag the dependency and give both teams the responsible owner and revised timeline."
+      ],
+      "faqs": [
+        {
+          "question": "Can the team collect documents and verify contact fields?",
+          "answer": "Yes, under a named source and verification checklist. Sensitive changes and unclear matches go to your authorized reviewer."
+        },
+        {
+          "question": "What can the owner see before launch?",
+          "answer": "The source contact, completed and pending tasks, blocked dependencies, and the next accountable owner for each open action."
+        }
+      ],
+      "related": [
+        "customer-experience-support",
+        "data-management-support",
+        "project-coordination-support"
+      ],
+      "cta": "Plan a customer onboarding handoff",
+      "alt": "Account support colleagues reviewing a launch worklist",
+      "image": "/studio-20261113/offshore-customer-onboarding-support.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "offshore-returns-processing",
+      "title": "Returns and Refund Coordination",
+      "description": "Track returns from authorization through warehouse receipt and finance review, including delayed refunds and stuck return records.",
+      "serviceDescription": "Track returns from authorization through warehouse receipt and finance review, including delayed refunds and stuck return records.",
+      "intro": "The carrier scan, warehouse receipt, and refund posting describe different events. A useful returns queue preserves each date and state so staff can identify the precise missing confirmation.",
+      "audience": "Retail and distribution teams with an approved return policy, carrier records and a finance reviewer.",
+      "scope": [
+        "Use the approved process to record requests and permitted authorizations.",
+        "Track shipping, warehouse inspection, restock, and refund status separately.",
+        "Reconcile open cases against finance settlement records and flag aged exceptions."
+      ],
+      "inputs": [
+        "Returns policy and administrative approval matrix",
+        "Order, warehouse and carrier reference data",
+        "Finance refund register and responsible review owners"
+      ],
+      "outputs": [
+        "Return authorization and receipt tracker",
+        "Pending refund and unmatched settlement queue",
+        "Escalations with the source, owner and response date"
+      ],
+      "workflow": [
+        "Validate the order and current return status.",
+        "Record each warehouse or finance milestone separately.",
+        "Escalate stuck records and document approved resolution and customer notification."
+      ],
+      "controls": [
+        "Compare order items and quantities to the return receipt.",
+        "Check prior refunds and credits before creating a finance request.",
+        "Review aged returns and unmatched settlements at an agreed cadence."
+      ],
+      "boundaries": [
+        "The client approves refunds, payment release and restocking decisions.",
+        "Customer policy exceptions go to the owner."
+      ],
+      "scenarios": [
+        "The portal says a return is closed but the refund register has no matching record. Link the authorization, payment reference and warehouse receipt, and ask finance to confirm next steps.",
+        "The warehouse rejects a returned item as damaged. Record the evidence received and send it to the authorized reviewer before promising a refund."
+      ],
+      "faqs": [
+        {
+          "question": "What happens when a refund stalls after receipt?",
+          "answer": "Compare warehouse and settlement evidence, then route a dated handoff to finance with the original order and refund reference."
+        },
+        {
+          "question": "Can the specialist approve exceptions?",
+          "answer": "The specialist works under authorized decision rules. Cases outside those rules go to your client reviewer for approval."
+        }
+      ],
+      "related": [
+        "customer-experience-support",
+        "finance-operations-support"
+      ],
+      "cta": "Review your returns and refund queue",
+      "alt": "A back-office colleague checking returned merchandise and packaging",
+      "image": "/studio-20261113/offshore-returns-processing.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "outsourced-month-end-close-support-services",
+      "title": "Bookkeeping and Month-End Close Support",
+      "description": "Prepare bank and card workpapers, close schedules, and documented exceptions for your finance reviewer.",
+      "serviceDescription": "Prepare bank and card workpapers, close schedules, and documented exceptions for your finance reviewer.",
+      "intro": "A close reviewer needs to separate reconciled balances, missing documents, and proposed adjustments. Connect each balance to its statement or ledger source and put unresolved items on the actual close calendar.",
+      "audience": "Finance teams that need recurring bookkeeping prep and a documented controller review at period end.",
+      "scope": [
+        "Record routine transactions under approved mappings and prepare bank and card reconciliations.",
+        "Maintain a period-end task calendar and outstanding account schedules.",
+        "Prepare proposed journals and variance evidence for the designated controller."
+      ],
+      "inputs": [
+        "Statement and ledger exports with prior close workpapers",
+        "Chart, permitted task rules and close checklist",
+        "Account reviewers and approval calendar"
+      ],
+      "outputs": [
+        "Bank and card reconciliation workpapers",
+        "Close status and age of open differences",
+        "Proposed-journal schedule with preparer and reviewer status"
+      ],
+      "workflow": [
+        "Confirm entity, account, currency, and cutoff for each workpaper.",
+        "Match transactions, identify timing differences and prepare open items.",
+        "Tie scheduled balances to the ledger and hand the reviewer the source and necessary decision."
+      ],
+      "controls": [
+        "Review beginning and ending balances against sources.",
+        "Keep unresolved items on the register until the owner confirms closure.",
+        "Sample approved bookkeeper entries and document corrections."
+      ],
+      "boundaries": [
+        "Accounting treatment and entry approval belong to the controller.",
+        "Your authorized reviewers approve account access, filing and release of funds."
+      ],
+      "scenarios": [
+        "One bank payment settles a company card. Match the settlement in the bank workpaper and track individual charges in the card workpaper. Route a missing receipt to their designated cardholder.",
+        "A supplier invoice arrives after the cutoff. Prepare the amount and service period for the reviewer and track any approved accrual separately."
+      ],
+      "faqs": [
+        {
+          "question": "Can bank and card accounts be reconciled within the close?",
+          "answer": "Yes. Use a separate workpaper for each account and link transfers or card settlements across the relevant records."
+        },
+        {
+          "question": "Who approves adjustments at close?",
+          "answer": "The bookkeeper assembles support and proposed entries. The controller approves accounting treatment and the final close."
+        }
+      ],
+      "related": [
+        "finance-operations-support",
+        "procurement-administration"
+      ],
+      "cta": "Plan your month-end close handoff",
+      "alt": "Finance specialist examining account records at a workstation",
+      "image": "/studio-20261113/outsourced-month-end-close-support-services.webp",
+      "position": "50% 50%"
     }
   ],
   "photos": {
