@@ -1,0 +1,86 @@
+{
+  "back-office-quality-review": {
+    "heading": "Distinguish a bad output from an unclear instruction",
+    "example": "Two reviewers classify the same request differently. Attach both decisions and the work instruction in effect when the item was handled. Send the mismatch for calibration and let the quality lead decide whether to correct the item, clarify the rule, or both.",
+    "question": "How should a first review sample be chosen?",
+    "answer": "Include a typical item, a known exception, and an older item completed under the current instructions."
+  },
+  "customer-experience-support": {
+    "heading": "Keep a reopened request with its original history",
+    "example": "A customer replies after a ticket is marked closed. Preserve the original timeline, note what the customer says remains unresolved, and reassign the case to the queue that owns the next response. Keep the new due time visible.",
+    "question": "Who decides whether to make an exception to a refund policy?",
+    "answer": "Send the facts and applicable policy reference to the authorized customer experience lead."
+  },
+  "data-management-support": {
+    "heading": "Record an unresolved conflict across source files",
+    "example": "Two customer exports list different region values for the same account. Keep both values with their source dates, apply the agreed precedence if it covers the case, and flag the remainder for the data owner.",
+    "question": "Can a source record be changed after a discrepancy is found?",
+    "answer": "Make a change only under the agreed correction procedure. Preserve the original value and the supporting evidence."
+  },
+  "finance-operations-support": {
+    "heading": "Distinguish a scheduled upload from a completed batch",
+    "example": "The finance tracker shows an export prepared before cutoff, but the receiving queue has no acknowledgment. Record the export time, receiving-system status, and accountable reviewer. Keep the batch pending until the team can trace confirmation.",
+    "question": "Can support staff release or approve funds?",
+    "answer": "The client’s authorized finance owner approves and releases payments. Support can prepare and reconcile the evidence."
+  },
+  "marketing-operations-support": {
+    "heading": "Recheck a scheduled campaign after an asset revision",
+    "example": "A campaign owner gives a new image after the email and landing page are already staged. Update the review inventory with the new asset version, note which placements still show the old file, and have the owner review the preview before scheduling.",
+    "question": "What should a campaign preview include?",
+    "answer": "Give reviewers the audience label, sender, scheduled date, visible copy, destination links, and current asset versions."
+  },
+  "offshore-customer-onboarding-support": {
+    "heading": "Separate customer tasks from access issues",
+    "example": "A new customer completed orientation but cannot access a shared workspace. Keep orientation marked complete and log the access request separately with the approver, user list, and request date so the account owner sees the actual blocker.",
+    "question": "Who issues customer access?",
+    "answer": "The customer or account team’s designated system owner approves and issues access using its established procedure."
+  },
+  "offshore-customer-satisfaction-survey-administration": {
+    "heading": "Keep a survey rerun from reaching recent recipients",
+    "example": "A customer list is refreshed after the first survey wave. Reapply the approved eligibility and suppression rules, log which records were excluded and why, then give the owner the revised send list and comparison counts for review.",
+    "question": "How are small response groups reported?",
+    "answer": "Apply the agreed minimum reporting threshold and let the survey owner review any grouping or disclosure decision."
+  },
+  "offshore-returns-processing": {
+    "heading": "Keep an incomplete return separate from a warehouse receipt",
+    "example": "A parcel arrives with two items, while the return authorization lists three. Record the warehouse receipt, item-level variance, and customer request reference. Give the returns lead the evidence before processing any adjustment.",
+    "question": "Does a warehouse receipt authorize a refund?",
+    "answer": "A receipt confirms which items arrived. The authorized returns owner reviews eligibility and any refund."
+  },
+  "outsourced-month-end-close-support-services": {
+    "heading": "Make a late source file visible in the close tracker",
+    "example": "A subledger arrives after the first close summary. Version the working schedule, record what period the file covers, and show affected balance checks separately for the finance reviewer. Leave unconfirmed adjustments open.",
+    "question": "Who approves posting close journals?",
+    "answer": "A designated finance reviewer approves and posts or authorizes posting through the client’s established controls."
+  },
+  "procurement-administration": {
+    "heading": "Confirm the current quote before a purchase review",
+    "example": "A vendor updates pack sizes after sending an earlier quote. Retain both quote versions, recalculate quantities for the review copy, and call out any change to freight or delivery terms before the buyer makes a decision.",
+    "question": "What goes into the quote comparison when terms differ?",
+    "answer": "Keep units, validity dates, shipping terms, and any prerequisites visible on separate fields so the buyer can compare them."
+  },
+  "project-coordination-support": {
+    "heading": "Make a delayed decision visible before a milestone slips",
+    "example": "A draft is ready while two deliverables await the same approval. Link the approval request to both tasks, show the latest useful decision date, and hand the project lead an updated milestone view identifying each dependent owner.",
+    "question": "How are tentative dates shown?",
+    "answer": "Keep proposed dates labeled separately from approved dates and record who confirmed a change."
+  },
+  "revenue-operations-support": {
+    "heading": "Show why the pipeline changed after cleanup",
+    "example": "An account merge changes which opportunities appear under a territory report. Capture the before and after relationships, keep the earliest attribution evidence, and give the operations owner a list of records affected by the merge.",
+    "question": "Who approves changes to lead routing or attribution rules?",
+    "answer": "The revenue operations owner approves rule changes. Support can test representative records and document the impact."
+  },
+  "shared-services-administration": {
+    "heading": "Route an exception without losing the original service clock",
+    "example": "A request spans two departments and the first queue cannot finish it. Keep the original received time, send the second queue a concise summary and the open decision, and keep one named owner responsible for status updates.",
+    "question": "How should repeated routing problems be handled?",
+    "answer": "Group repeated cases by reason and bring examples to the shared services owner for a routing or instruction change."
+  },
+  "technical-support-desk": {
+    "heading": "Package an intermittent issue for second-line review",
+    "example": "A login issue disappears when the requester retries. Record the affected account type, timestamps, environment, and safe steps taken. Hand secondary support the earlier behavior and current state so it can investigate without relying on the requester’s memory.",
+    "question": "Who decides whether a system setting needs to change?",
+    "answer": "The authorized technical owner approves system changes. The desk records symptoms, approved troubleshooting, and the escalation path."
+  }
+}
