@@ -1,3 +1,4 @@
+import { december17BlogDetails, december17BlogPosts } from './campaign-2026-12-17-blog';
 import { december16BlogDetails, december16BlogPosts } from './campaign-2026-12-16-blog';
 import { october22BlogDetails, october22BlogPosts } from './campaign-2026-10-22';
 import { october26BlogDetails, october26BlogPosts } from './campaign-2026-10-26-blog';
@@ -107,13 +108,13 @@ export const todayBlogDetails = Object.fromEntries(todayBlogPosts.map((post) => 
 
 // Keep the public blog catalog focused on the fully authored October library.
 // Older generated URLs redirect to /blog instead of remaining as repetitive thin pages.
-export const allBlogPosts = [...december16BlogPosts, ...november11BlogPosts,
+export const allBlogPosts = [...december17BlogPosts, ...december16BlogPosts, ...november11BlogPosts,
   ...november10BlogPosts,
   ...november09BlogPosts,
   ...november08BlogPosts,
   ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november02BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...october8BlogPosts, ...october5BlogPosts, ...october2BlogPosts, ...blogPosts] as const;
 
-export const campaignBlogDetails = { ...december16BlogDetails, ...november11BlogDetails,
+export const campaignBlogDetails = { ...december17BlogDetails, ...december16BlogDetails, ...november11BlogDetails,
   ...november10BlogDetails,
   ...november09BlogDetails,
   ...november08BlogDetails,

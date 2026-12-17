@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/business-process-outsourcing.before.md",
+  "before_sha256": "4e9a85849ec535c8aeefdaa346408859a0730c0b5e1840a118767fa7667fa986",
+  "audit_path": "publishing/humanizer/business-process-outsourcing.audit.md",
+  "final_sha256": "d249a9e480ee3e45efb749be9ba033575f6dc96035aa79145949490b5f32244a",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "business process outsourcing",
+    "Key takeaways",
+    "Introduction to Business Process Outsourcing (BPO)",
+    "Key Industries Utilizing BPO",
+    "Healthcare",
+    "Finance",
+    "Telecommunications",
+    "Retail",
+    "Types of BPO Services Offered",
+    "Customer support",
+    "Finance and accounting",
+    "Human resources",
+    "Information technology",
+    "Back-office work",
+    "Benefits and Challenges of BPO",
+    "Benefits",
+    "Challenges",
+    "How to Choose the Right BPO Provider",
+    "Common questions",
+    "What industries commonly use BPO?",
+    "What are the main advantages of BPO?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
