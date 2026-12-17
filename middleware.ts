@@ -11,7 +11,8 @@ export function middleware(request: NextRequest) {
     }
   })();
   const host = request.headers.get('host')?.split(':')[0]?.toLowerCase();
-  if (forwardedProto === 'http' || cloudflareProto === 'http' || host === 'www.offshoreadvantages.com') {
+  const localPreview = !host || host === 'localhost' || host === '127.0.0.1' || host === '[::1]';
+  if (!localPreview && (forwardedProto === 'http' || cloudflareProto === 'http' || host === 'www.offshoreadvantages.com')) {
     const url = request.nextUrl.clone();
     url.protocol = 'https:';
     url.hostname = 'offshoreadvantages.com';

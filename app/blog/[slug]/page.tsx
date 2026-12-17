@@ -27,6 +27,7 @@ import { renderAugust21Article } from "../../aug21-content";
 import { august23BlogDetails } from "../../blog-batch-2026-08-23";
 import { resolveEditorialImage } from "../../editorial-images";
 import { ArticleSidebar } from "../../ArticleSidebar";
+import { OwnerArticle, type OwnerArticleDetail } from "../../OwnerArticle";
 
 const siteUrl = "https://offshoreadvantages.com";
 const readerDate = new Intl.DateTimeFormat("en-US", {
@@ -91,7 +92,7 @@ const detailsBySlug = {
   ...august21BlogDetails,
   ...august23BlogDetails,
   ...campaignBlogDetails,
-} as Record<string, BlogDetail>;
+} as unknown as Record<string, BlogDetail>;
 
 export function generateStaticParams() {
   return allBlogPosts.map((post) => ({ slug: post.slug }));
@@ -647,6 +648,21 @@ export default async function Post({
       },
     ],
   };
+  if (detail && "ownerLayout" in detail && (detail as { ownerLayout?: boolean }).ownerLayout) {
+    return (
+      <>
+        <Header />
+        <OwnerArticle
+          post={post}
+          detail={detail as unknown as OwnerArticleDetail}
+          heroImage={editorialImage}
+          publishedLabel={published ? formatReaderDate(published) : undefined}
+          schema={schema}
+        />
+        <Footer />
+      </>
+    );
+  }
   const headers = detail?.tableHeaders ?? [
     "Area",
     "Question to ask",

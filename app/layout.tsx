@@ -5,6 +5,7 @@ import './v3.css';
 import type { Metadata } from 'next';
 
 import './studio.css';
+import './owner-article.css';
 import "./site-chrome-fixes.css";
 
 export const metadata: Metadata = {

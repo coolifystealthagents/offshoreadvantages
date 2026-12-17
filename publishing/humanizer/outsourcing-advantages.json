@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-advantages.before.md",
+  "before_sha256": "c7adc782020f9aae2566fae5eb646572c8b37ba0d7a4034ecead057b1e814f01",
+  "audit_path": "publishing/humanizer/outsourcing-advantages.audit.md",
+  "final_sha256": "aaadadcefe868036f9d8a14916629e395a62f6cc795b6c7a3d3b05802ddc3e0e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "outsourcing advantages",
+    "Key takeaways",
+    "Overview of outsourcing and its role in business",
+    "Top advantages of outsourcing",
+    "Lower costs",
+    "Access to expert skills",
+    "More time for core work",
+    "Flexible teams",
+    "Potential disadvantages to consider",
+    "Less direct control",
+    "Communication and time gaps",
+    "Hidden setup costs",
+    "Data and compliance risks",
+    "How outsourcing impacts business growth",
+    "Balancing advantages and risks",
+    "Common questions",
+    "What are the key advantages and disadvantages of outsourcing?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
