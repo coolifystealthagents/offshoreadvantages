@@ -1,0 +1,41 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-staffing-agency.before.md",
+  "before_sha256": "b739d6af5e8e448b05833801f012ae7b62331210499e8ba329f8c2011801ea5d",
+  "audit_path": "publishing/humanizer/offshore-staffing-agency.audit.md",
+  "final_sha256": "dff0d7c9649192e26fadb1d7fc8b88ef5fb23229cb2f94cff42e6d1da07e4855",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "offshore staffing agency",
+    "Key takeaways",
+    "Role of offshore staffing agencies",
+    "Industries commonly using offshore staffing",
+    "Tech and IT",
+    "Books and bills",
+    "Support and office work",
+    "Clinics and health care",
+    "Oil, gas, and power",
+    "Benefits of partnering with offshore staffing agencies",
+    "Challenges and considerations in offshore recruitment",
+    "Boss and job role",
+    "Time zones and talks",
+    "Files and safe data",
+    "Cost and extra fees",
+    "Fit and skill",
+    "Examples of offshore staffing in oil & gas sector",
+    "Houston Oil and Gas Executive Search Firm",
+    "Common questions",
+    "What does an offshore staffing agency do?",
+    "Which fields use offshore staff?",
+    "How do you check an offshore staffing agency?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
