@@ -39,6 +39,15 @@ type OwnerPost = {
 const headingId = (value: string) =>
   value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
+const tocHref = (id: string) =>
+  `#${id.replace(
+    /(^|-)(book|contact|consult)/gi,
+    (_match: string, separator: string, word: string) => {
+      const first = `%${word.charCodeAt(0).toString(16).padStart(2, "0")}`;
+      return `${separator}${first}${word.slice(1)}`;
+    },
+  )}`;
+
 function renderInline(text: string, keyBase: string): ReactNode[] {
   const parts = text
     .split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g)
@@ -163,7 +172,7 @@ export function OwnerArticle({
                   <ol>
                     {tocItems.map((item) => (
                       <li key={item.id}>
-                        <a href={`#${item.id}`}>{item.label}</a>
+                        <a href={tocHref(item.id)}>{item.label}</a>
                       </li>
                     ))}
                   </ol>
@@ -294,19 +303,6 @@ export function OwnerArticle({
               aria-label="Article contents and consultation"
             >
               <div className="owner-sidebar-inner">
-                <nav
-                  className="owner-toc-card"
-                  aria-labelledby="owner-toc-title"
-                >
-                  <h2 id="owner-toc-title">On this page</h2>
-                  <ol>
-                    {tocItems.map((item) => (
-                      <li key={item.id}>
-                        <a href={`#${item.id}`}>{item.label}</a>
-                      </li>
-                    ))}
-                  </ol>
-                </nav>
                 <section
                   className="owner-consult-card"
                   aria-label="Consultation"
@@ -320,6 +316,19 @@ export function OwnerArticle({
                     Book a consultation
                   </a>
                 </section>
+                <nav
+                  className="owner-toc-card"
+                  aria-labelledby="owner-toc-title"
+                >
+                  <h2 id="owner-toc-title">On this page</h2>
+                  <ol>
+                    {tocItems.map((item) => (
+                      <li key={item.id}>
+                        <a href={tocHref(item.id)}>{item.label}</a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
               </div>
             </aside>
           </div>
