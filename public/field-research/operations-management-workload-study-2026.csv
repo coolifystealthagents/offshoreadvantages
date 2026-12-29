@@ -1,0 +1,906 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,Freedom to Make Decisions,A lot of freedom,95.43,36,08/2023,79.2681,99.1302,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,Freedom to Make Decisions,A lot of freedom,48.15,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,Freedom to Make Decisions,A lot of freedom,86.02,22,08/2023,51.3021,97.2949,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,Freedom to Make Decisions,A lot of freedom,63.32,17,08/2026,37.1368,83.4618,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Sales Managers,Freedom to Make Decisions,A lot of freedom,28.57,21,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,Freedom to Make Decisions,A lot of freedom,30.56,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Administrative Services Managers,Freedom to Make Decisions,A lot of freedom,54.32,44,07/2017,36.4265,71.1715,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,Freedom to Make Decisions,A lot of freedom,37.38,34,08/2024,18.6917,60.7895,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,Freedom to Make Decisions,A lot of freedom,50.0,20,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,Freedom to Make Decisions,A lot of freedom,53.55,21,07/2016,21.7567,82.7032,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,Freedom to Make Decisions,A lot of freedom,47.2,22,08/2022,18.6410,77.7125,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,Freedom to Make Decisions,A lot of freedom,20.0,25,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,Freedom to Make Decisions,A lot of freedom,63.48,29,07/2014,42.0773,80.6240,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,Freedom to Make Decisions,A lot of freedom,55.8,44,08/2021,37.3970,72.7434,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Quality Control Systems Managers,Freedom to Make Decisions,A lot of freedom,33.09,21,08/2022,10.6348,67.2694,https://www.onetonline.org/link/details/11-3051.01
+Occupations (%),Geothermal Production Managers,Freedom to Make Decisions,A lot of freedom,63.33,17,07/2011,39.0802,82.3045,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,Freedom to Make Decisions,A lot of freedom,48.84,20,07/2016,27.1077,71.0188,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,Freedom to Make Decisions,A lot of freedom,68.04,21,08/2020,30.3893,91.2149,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,Freedom to Make Decisions,A lot of freedom,60.34,28,07/2016,39.6694,77.8749,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,Freedom to Make Decisions,A lot of freedom,31.58,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,Freedom to Make Decisions,A lot of freedom,42.86,21,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,Freedom to Make Decisions,A lot of freedom,31.82,22,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,Freedom to Make Decisions,A lot of freedom,42.86,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,Freedom to Make Decisions,A lot of freedom,40.0,20,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare",Freedom to Make Decisions,A lot of freedom,35.42,48,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary",Freedom to Make Decisions,A lot of freedom,42.94,42,08/2026,21.3816,67.5583,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary",Freedom to Make Decisions,A lot of freedom,65.61,42,08/2018,42.6062,83.0639,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,Freedom to Make Decisions,A lot of freedom,52.96,19,08/2020,28.3849,76.1740,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,Freedom to Make Decisions,A lot of freedom,49.93,35,07/2014,28.4785,71.4022,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,Freedom to Make Decisions,A lot of freedom,47.35,34,08/2025,19.7575,76.6594,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,Freedom to Make Decisions,A lot of freedom,50.82,28,08/2023,27.4770,73.8112,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling",Freedom to Make Decisions,A lot of freedom,55.71,30,08/2026,31.5800,77.4181,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,Freedom to Make Decisions,A lot of freedom,59.77,15,07/2017,24.6049,87.1242,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,Freedom to Make Decisions,A lot of freedom,29.63,27,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,Freedom to Make Decisions,A lot of freedom,43.66,23,08/2021,21.4692,68.7115,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,Freedom to Make Decisions,A lot of freedom,40.31,19,08/2021,18.6274,66.5748,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,Freedom to Make Decisions,A lot of freedom,40.91,22,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,Freedom to Make Decisions,A lot of freedom,40.79,28,07/2016,20.9955,64.1108,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers",Freedom to Make Decisions,A lot of freedom,51.85,27,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,Freedom to Make Decisions,A lot of freedom,35.04,24,08/2018,15.9585,60.4997,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,Freedom to Make Decisions,A lot of freedom,45.45,22,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,Freedom to Make Decisions,A lot of freedom,74.41,20,08/2024,40.2229,92.6300,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,Freedom to Make Decisions,A lot of freedom,53.85,26,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Spa Managers,Freedom to Make Decisions,A lot of freedom,78.96,13,08/2026,40.6290,95.3655,https://www.onetonline.org/link/details/11-9179.02
+Occupations (%),Regulatory Affairs Managers,Freedom to Make Decisions,A lot of freedom,21.74,23,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,Freedom to Make Decisions,A lot of freedom,49.1,26,08/2019,25.2349,73.3903,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,Freedom to Make Decisions,A lot of freedom,54.55,22,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,Freedom to Make Decisions,A lot of freedom,66.74,21,08/2021,32.0940,89.4975,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,Freedom to Make Decisions,A lot of freedom,45.88,19,07/2016,19.7278,74.5215,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,Freedom to Make Decisions,A lot of freedom,9.09,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes",Freedom to Make Decisions,A lot of freedom,34.42,22,08/2020,12.3688,66.1163,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Wholesale and Retail Buyers, Except Farm Products",Freedom to Make Decisions,A lot of freedom,17.4,16,08/2026,3.9995,51.5622,https://www.onetonline.org/link/details/13-1022.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Freedom to Make Decisions,A lot of freedom,40.0,20,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators",Freedom to Make Decisions,A lot of freedom,56.51,46,08/2022,41.0256,70.8191,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage",Freedom to Make Decisions,A lot of freedom,63.78,22,07/2016,29.4334,88.1468,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,Freedom to Make Decisions,A lot of freedom,10.0,20,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,Freedom to Make Decisions,A lot of freedom,63.59,41,07/2015,43.7397,79.6887,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Coroners,Freedom to Make Decisions,A lot of freedom,45.0,20,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,Freedom to Make Decisions,A lot of freedom,3.7,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,Freedom to Make Decisions,A lot of freedom,30.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,Freedom to Make Decisions,A lot of freedom,18.18,22,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Human Resources Specialists,Freedom to Make Decisions,A lot of freedom,49.06,38,08/2019,25.8151,72.7136,https://www.onetonline.org/link/details/13-1071.00
+Occupations (%),Farm Labor Contractors,Freedom to Make Decisions,A lot of freedom,38.84,14,08/2026,14.9851,69.5798,https://www.onetonline.org/link/details/13-1074.00
+Occupations (%),Labor Relations Specialists,Freedom to Make Decisions,A lot of freedom,38.1,21,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,Freedom to Make Decisions,A lot of freedom,29.17,24,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,Freedom to Make Decisions,A lot of freedom,8.7,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,Freedom to Make Decisions,A lot of freedom,27.27,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,Freedom to Make Decisions,A lot of freedom,27.27,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,Freedom to Make Decisions,A lot of freedom,38.1,21,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners",Freedom to Make Decisions,A lot of freedom,61.18,25,07/2016,28.8969,85.9353,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists",Freedom to Make Decisions,A lot of freedom,9.52,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,Freedom to Make Decisions,A lot of freedom,34.78,23,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,Freedom to Make Decisions,A lot of freedom,43.48,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,Freedom to Make Decisions,A lot of freedom,21.74,23,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,Freedom to Make Decisions,A lot of freedom,13.04,23,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,Freedom to Make Decisions,A lot of freedom,61.89,26,07/2014,36.3991,82.1730,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,Freedom to Make Decisions,A lot of freedom,55.0,20,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,Freedom to Make Decisions,A lot of freedom,13.79,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,Freedom to Make Decisions,A lot of freedom,43.48,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,Freedom to Make Decisions,A lot of freedom,58.33,24,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,Freedom to Make Decisions,A lot of freedom,29.22,17,08/2024,10.8228,58.4161,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,Freedom to Make Decisions,A lot of freedom,15.38,26,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,Freedom to Make Decisions,A lot of freedom,46.67,30,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,Freedom to Make Decisions,A lot of freedom,13.04,23,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,Freedom to Make Decisions,A lot of freedom,26.67,30,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,Freedom to Make Decisions,A lot of freedom,48.98,22,08/2020,22.2910,76.2660,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),"Tax Examiners and Collectors, and Revenue Agents",Freedom to Make Decisions,A lot of freedom,37.1,23,08/2022,11.2201,73.3492,https://www.onetonline.org/link/details/13-2081.00
+Occupations (%),Tax Preparers,Freedom to Make Decisions,A lot of freedom,25.0,20,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,Freedom to Make Decisions,A lot of freedom,25.0,20,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts",Freedom to Make Decisions,A lot of freedom,37.5,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,Freedom to Make Decisions,A lot of freedom,33.53,24,08/2023,11.1870,66.8952,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,Freedom to Make Decisions,A lot of freedom,14.29,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,Freedom to Make Decisions,A lot of freedom,22.58,25,08/2018,5.8629,57.7198,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,Freedom to Make Decisions,A lot of freedom,54.35,17,08/2019,21.6490,83.6885,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,Freedom to Make Decisions,A lot of freedom,49.42,42,07/2014,31.5844,67.4080,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer Network Architects,Freedom to Make Decisions,A lot of freedom,15.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,Freedom to Make Decisions,A lot of freedom,32.26,31,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Administrators,Freedom to Make Decisions,A lot of freedom,55.99,22,08/2023,27.9904,80.6365,https://www.onetonline.org/link/details/15-1242.00
+Occupations (%),Database Architects,Freedom to Make Decisions,A lot of freedom,28.57,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,Freedom to Make Decisions,A lot of freedom,21.74,23,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,Freedom to Make Decisions,A lot of freedom,30.0,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,Freedom to Make Decisions,A lot of freedom,27.97,22,08/2018,7.0809,66.4176,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Developers,Freedom to Make Decisions,A lot of freedom,41.14,28,08/2025,16.4644,71.2532,https://www.onetonline.org/link/details/15-1252.00
+Occupations (%),Software Quality Assurance Analysts and Testers,Freedom to Make Decisions,A lot of freedom,23.53,34,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,Freedom to Make Decisions,A lot of freedom,41.67,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Video Game Designers,Freedom to Make Decisions,A lot of freedom,15.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,Freedom to Make Decisions,A lot of freedom,25.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Document Management Specialists,Freedom to Make Decisions,A lot of freedom,20.0,20,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,Freedom to Make Decisions,A lot of freedom,45.0,20,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,Freedom to Make Decisions,A lot of freedom,27.78,18,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,Freedom to Make Decisions,A lot of freedom,26.92,26,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,Freedom to Make Decisions,A lot of freedom,25.0,16,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,Freedom to Make Decisions,A lot of freedom,22.73,22,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,Freedom to Make Decisions,A lot of freedom,28.57,21,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,Freedom to Make Decisions,A lot of freedom,29.41,34,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,Freedom to Make Decisions,A lot of freedom,65.0,20,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,Freedom to Make Decisions,A lot of freedom,14.29,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,Freedom to Make Decisions,A lot of freedom,34.78,23,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,Freedom to Make Decisions,A lot of freedom,24.0,25,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,Freedom to Make Decisions,A lot of freedom,31.82,22,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,Freedom to Make Decisions,A lot of freedom,15.0,20,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,Freedom to Make Decisions,A lot of freedom,40.07,22,07/2014,20.9651,62.7612,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval",Freedom to Make Decisions,A lot of freedom,26.09,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,Freedom to Make Decisions,A lot of freedom,20.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,Freedom to Make Decisions,A lot of freedom,29.28,16,08/2018,8.1169,66.0004,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,Freedom to Make Decisions,A lot of freedom,30.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,Freedom to Make Decisions,A lot of freedom,30.77,26,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Aerospace Engineers,Freedom to Make Decisions,A lot of freedom,8.94,13,08/2026,1.0774,46.9363,https://www.onetonline.org/link/details/17-2011.00
+Occupations (%),Agricultural Engineers,Freedom to Make Decisions,A lot of freedom,30.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,Freedom to Make Decisions,A lot of freedom,18.18,22,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,Freedom to Make Decisions,A lot of freedom,30.43,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,Freedom to Make Decisions,A lot of freedom,19.05,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,Freedom to Make Decisions,A lot of freedom,18.18,22,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,Freedom to Make Decisions,A lot of freedom,26.09,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,Freedom to Make Decisions,A lot of freedom,31.03,29,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,Freedom to Make Decisions,A lot of freedom,61.41,19,08/2023,30.4734,85.2502,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer",Freedom to Make Decisions,A lot of freedom,69.56,19,08/2022,39.7424,88.7904,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,Freedom to Make Decisions,A lot of freedom,36.04,30,07/2015,18.2008,58.7937,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,Freedom to Make Decisions,A lot of freedom,9.52,21,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,Freedom to Make Decisions,A lot of freedom,26.92,26,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,Freedom to Make Decisions,A lot of freedom,51.97,23,08/2020,30.5738,72.6679,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,Freedom to Make Decisions,A lot of freedom,60.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,Freedom to Make Decisions,A lot of freedom,30.77,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,Freedom to Make Decisions,A lot of freedom,27.78,18,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,Freedom to Make Decisions,A lot of freedom,24.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,Freedom to Make Decisions,A lot of freedom,50.29,28,08/2024,33.6252,66.8868,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,Freedom to Make Decisions,A lot of freedom,18.18,22,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,Freedom to Make Decisions,A lot of freedom,23.81,21,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers",Freedom to Make Decisions,A lot of freedom,43.99,20,08/2018,17.5190,74.3833,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,Freedom to Make Decisions,A lot of freedom,19.05,21,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,Freedom to Make Decisions,A lot of freedom,43.51,19,08/2020,19.7311,70.7078,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar",Freedom to Make Decisions,A lot of freedom,20.0,20,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Microsystems Engineers,Freedom to Make Decisions,A lot of freedom,57.74,18,07/2016,28.6560,82.2937,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,Freedom to Make Decisions,A lot of freedom,34.78,23,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,Freedom to Make Decisions,A lot of freedom,37.93,29,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,Freedom to Make Decisions,A lot of freedom,32.81,37,07/2012,18.6426,51.0011,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,Freedom to Make Decisions,A lot of freedom,17.86,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,Freedom to Make Decisions,A lot of freedom,29.2,20,08/2026,7.6724,67.1692,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,Freedom to Make Decisions,A lot of freedom,26.73,70,08/2022,11.7703,49.9296,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,Freedom to Make Decisions,A lot of freedom,46.93,18,08/2026,24.3926,70.7902,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Aerospace Engineering and Operations Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,23.3,17,08/2019,7.2779,54.0443,https://www.onetonline.org/link/details/17-3021.00
+Occupations (%),Civil Engineering Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,27.48,28,07/2017,11.8898,51.5616,https://www.onetonline.org/link/details/17-3022.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,36.21,43,08/2022,23.5640,51.1120,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,Freedom to Make Decisions,A lot of freedom,40.91,22,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Environmental Engineering Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,31.41,34,07/2014,13.5671,57.1871,https://www.onetonline.org/link/details/17-3025.00
+Occupations (%),Industrial Engineering Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,16.05,17,08/2026,4.4028,44.2340,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,40.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,33.01,34,08/2022,17.8256,52.8069,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,Freedom to Make Decisions,A lot of freedom,11.11,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,24.35,15,08/2026,5.1423,65.6607,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,Freedom to Make Decisions,A lot of freedom,40.91,22,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,Freedom to Make Decisions,A lot of freedom,23.81,21,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,Freedom to Make Decisions,A lot of freedom,52.07,37,08/2026,32.8812,70.6623,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,Freedom to Make Decisions,A lot of freedom,52.17,23,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,Freedom to Make Decisions,A lot of freedom,27.27,22,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,Freedom to Make Decisions,A lot of freedom,52.38,21,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,Freedom to Make Decisions,A lot of freedom,40.0,20,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,Freedom to Make Decisions,A lot of freedom,31.82,22,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,Freedom to Make Decisions,A lot of freedom,64.29,28,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Bioinformatics Scientists,Freedom to Make Decisions,A lot of freedom,60.97,14,08/2026,34.6131,82.1750,https://www.onetonline.org/link/details/19-1029.01
+Occupations (%),Molecular and Cellular Biologists,Freedom to Make Decisions,A lot of freedom,26.92,26,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,Freedom to Make Decisions,A lot of freedom,64.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,Freedom to Make Decisions,A lot of freedom,47.38,16,08/2025,19.2548,77.2706,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,Freedom to Make Decisions,A lot of freedom,34.78,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,Freedom to Make Decisions,A lot of freedom,45.83,24,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,Freedom to Make Decisions,A lot of freedom,39.29,28,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,Freedom to Make Decisions,A lot of freedom,59.18,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,Freedom to Make Decisions,A lot of freedom,57.89,19,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists",Freedom to Make Decisions,A lot of freedom,41.1,26,08/2021,22.7665,62.2894,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,Freedom to Make Decisions,A lot of freedom,82.61,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,Freedom to Make Decisions,A lot of freedom,63.33,30,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,Freedom to Make Decisions,A lot of freedom,25.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Chemists,Freedom to Make Decisions,A lot of freedom,43.56,19,08/2023,26.5795,62.1898,https://www.onetonline.org/link/details/19-2031.00
+Occupations (%),Materials Scientists,Freedom to Make Decisions,A lot of freedom,19.05,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health",Freedom to Make Decisions,A lot of freedom,17.16,30,08/2023,5.8962,40.6358,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,Freedom to Make Decisions,A lot of freedom,26.09,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,Freedom to Make Decisions,A lot of freedom,45.45,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,Freedom to Make Decisions,A lot of freedom,43.48,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers",Freedom to Make Decisions,A lot of freedom,29.63,27,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,Freedom to Make Decisions,A lot of freedom,31.82,22,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,Freedom to Make Decisions,A lot of freedom,24.0,25,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,Freedom to Make Decisions,A lot of freedom,60.87,23,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,Freedom to Make Decisions,A lot of freedom,81.48,27,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,Freedom to Make Decisions,A lot of freedom,19.23,26,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,Freedom to Make Decisions,A lot of freedom,42.31,26,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,Freedom to Make Decisions,A lot of freedom,68.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,Freedom to Make Decisions,A lot of freedom,52.0,25,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,Freedom to Make Decisions,A lot of freedom,76.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,Freedom to Make Decisions,A lot of freedom,83.33,24,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,Freedom to Make Decisions,A lot of freedom,80.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,Freedom to Make Decisions,A lot of freedom,12.5,24,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,Freedom to Make Decisions,A lot of freedom,50.0,20,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,Freedom to Make Decisions,A lot of freedom,50.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,Freedom to Make Decisions,A lot of freedom,64.13,20,08/2025,33.1776,86.5522,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,Freedom to Make Decisions,A lot of freedom,84.62,26,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,Freedom to Make Decisions,A lot of freedom,15.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,Freedom to Make Decisions,A lot of freedom,29.98,19,08/2024,14.5732,51.7999,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,Freedom to Make Decisions,A lot of freedom,34.78,23,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,Freedom to Make Decisions,A lot of freedom,53.39,17,08/2023,28.3497,76.8280,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,Freedom to Make Decisions,A lot of freedom,8.44,16,08/2026,1.7137,32.7918,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,Freedom to Make Decisions,A lot of freedom,25.96,17,08/2021,10.4008,51.4372,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health",Freedom to Make Decisions,A lot of freedom,13.64,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,Freedom to Make Decisions,A lot of freedom,15.29,36,07/2014,6.5018,31.8933,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,Freedom to Make Decisions,A lot of freedom,30.91,28,08/2019,13.1675,56.8905,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,Freedom to Make Decisions,A lot of freedom,52.74,31,08/2018,32.4985,72.1259,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Forensic Science Technicians,Freedom to Make Decisions,A lot of freedom,20.09,28,08/2023,7.1710,44.9955,https://www.onetonline.org/link/details/19-4092.00
+Occupations (%),Quality Control Analysts,Freedom to Make Decisions,A lot of freedom,36.75,17,08/2020,18.1857,60.2965,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Remote Sensing Technicians,Freedom to Make Decisions,A lot of freedom,41.13,19,07/2012,15.2006,73.1394,https://www.onetonline.org/link/details/19-4099.03
+Occupations (%),Occupational Health and Safety Specialists,Freedom to Make Decisions,A lot of freedom,26.09,23,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,Freedom to Make Decisions,A lot of freedom,33.33,24,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors",Freedom to Make Decisions,A lot of freedom,26.2,30,08/2024,8.1479,58.6892,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,Freedom to Make Decisions,A lot of freedom,79.31,29,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,Freedom to Make Decisions,A lot of freedom,67.86,28,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,Freedom to Make Decisions,A lot of freedom,52.94,34,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers",Freedom to Make Decisions,A lot of freedom,48.4,21,08/2018,21.1920,76.5969,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,Freedom to Make Decisions,A lot of freedom,40.74,27,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,Freedom to Make Decisions,A lot of freedom,45.73,23,08/2021,27.7304,64.9161,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,Freedom to Make Decisions,A lot of freedom,39.55,35,08/2020,22.4847,59.6035,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,Freedom to Make Decisions,A lot of freedom,40.41,27,08/2020,18.5400,66.8935,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,Freedom to Make Decisions,A lot of freedom,26.94,16,08/2026,5.6916,69.2648,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),Clergy,Freedom to Make Decisions,A lot of freedom,72.33,23,08/2023,54.2505,85.2158,https://www.onetonline.org/link/details/21-2011.00
+Occupations (%),"Directors, Religious Activities and Education",Freedom to Make Decisions,A lot of freedom,77.97,18,08/2023,46.4035,93.5352,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,Freedom to Make Decisions,A lot of freedom,71.44,26,08/2024,44.3095,88.7216,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),Judicial Law Clerks,Freedom to Make Decisions,A lot of freedom,30.63,17,08/2021,10.2147,63.1531,https://www.onetonline.org/link/details/23-1012.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers",Freedom to Make Decisions,A lot of freedom,85.71,35,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators",Freedom to Make Decisions,A lot of freedom,85.0,20,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates",Freedom to Make Decisions,A lot of freedom,99.53,20,08/2020,97.7653,99.9030,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),Paralegals and Legal Assistants,Freedom to Make Decisions,A lot of freedom,41.99,19,08/2024,14.0446,76.2325,https://www.onetonline.org/link/details/23-2011.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers",Freedom to Make Decisions,A lot of freedom,56.91,23,08/2026,27.9506,81.8013,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,85.09,36,08/2019,60.4707,95.5135,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,73.88,32,08/2019,48.4984,89.4666,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,47.37,40,08/2019,25.7759,69.9994,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,73.51,27,08/2019,48.8144,88.9853,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,73.82,21,08/2019,42.6039,91.4652,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Agricultural Sciences Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,73.37,24,08/2019,48.4149,88.9964,https://www.onetonline.org/link/details/25-1041.00
+Occupations (%),"Biological Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,95.81,43,08/2019,87.3637,98.6978,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,77.39,19,08/2020,33.4742,95.8841,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,86.33,36,08/2019,69.9490,94.4837,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,78.87,33,08/2019,51.2243,92.9922,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,65.89,52,08/2019,36.9194,86.4398,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,78.85,42,08/2019,60.4737,90.0815,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,59.09,22,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,67.97,41,08/2019,47.1885,83.4457,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,79.35,25,08/2019,49.7654,93.7147,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,93.65,38,08/2019,72.4721,98.8058,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,75.54,37,08/2019,44.3921,92.2759,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,89.44,30,08/2019,70.3341,96.8022,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,88.25,33,08/2019,73.9110,95.2200,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,86.11,19,08/2019,63.0077,95.7553,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,42.21,34,08/2019,19.7948,68.3681,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,86.11,20,08/2019,49.6752,97.4973,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Library Science Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,87.83,19,08/2019,56.4170,97.5756,https://www.onetonline.org/link/details/25-1082.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,69.38,22,08/2019,40.0886,88.4712,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,92.86,28,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Social Work Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,74.4,17,08/2021,45.8559,90.8885,https://www.onetonline.org/link/details/25-1113.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,65.52,56,08/2019,50.9082,77.6843,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,41.67,24,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,61.86,34,08/2019,32.7495,84.3819,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,52.79,25,08/2019,23.5242,80.2606,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,93.52,22,08/2019,80.2149,98.0926,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,72.73,33,08/2019,43.6705,90.1732,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,56.25,30,08/2019,25.8664,82.5751,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,64.35,34,08/2019,38.5986,83.8248,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary",Freedom to Make Decisions,A lot of freedom,56.63,43,08/2019,34.4309,76.4595,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education",Freedom to Make Decisions,A lot of freedom,23.9,31,08/2019,8.5355,51.3867,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education",Freedom to Make Decisions,A lot of freedom,37.71,40,08/2018,20.6904,58.4234,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education",Freedom to Make Decisions,A lot of freedom,54.42,23,08/2024,25.3452,80.7651,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School",Freedom to Make Decisions,A lot of freedom,20.35,26,08/2026,6.8857,46.8882,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education",Freedom to Make Decisions,A lot of freedom,49.89,36,08/2025,36.3459,63.4448,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School",Freedom to Make Decisions,A lot of freedom,38.1,38,08/2025,19.8912,60.4000,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool",Freedom to Make Decisions,A lot of freedom,8.76,25,08/2026,2.2955,28.1918,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten",Freedom to Make Decisions,A lot of freedom,31.56,26,08/2026,13.2562,58.1770,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School",Freedom to Make Decisions,A lot of freedom,6.68,26,08/2025,1.7718,22.1070,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School",Freedom to Make Decisions,A lot of freedom,20.52,28,08/2026,6.3700,49.4966,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School",Freedom to Make Decisions,A lot of freedom,64.07,32,08/2025,36.8902,84.4701,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,Freedom to Make Decisions,A lot of freedom,54.55,22,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Freedom to Make Decisions,A lot of freedom,44.49,22,08/2018,21.8513,69.6654,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,Freedom to Make Decisions,A lot of freedom,79.2,32,08/2019,53.9406,92.5274,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),"Substitute Teachers, Short-Term",Freedom to Make Decisions,A lot of freedom,56.64,34,08/2025,30.6128,79.4605,https://www.onetonline.org/link/details/25-3031.00
+Occupations (%),Tutors,Freedom to Make Decisions,A lot of freedom,45.45,22,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,Freedom to Make Decisions,A lot of freedom,19.35,31,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,Freedom to Make Decisions,A lot of freedom,69.02,35,08/2018,48.9203,83.8252,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,Freedom to Make Decisions,A lot of freedom,50.0,26,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,Freedom to Make Decisions,A lot of freedom,29.63,27,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,Freedom to Make Decisions,A lot of freedom,38.89,36,07/2017,17.2571,66.0083,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,Freedom to Make Decisions,A lot of freedom,74.07,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),Instructional Coordinators,Freedom to Make Decisions,A lot of freedom,49.77,23,08/2018,19.4724,80.2314,https://www.onetonline.org/link/details/25-9031.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Freedom to Make Decisions,A lot of freedom,29.77,22,08/2024,8.0849,67.1339,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education",Freedom to Make Decisions,A lot of freedom,11.01,28,08/2025,3.0132,33.0135,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary",Freedom to Make Decisions,A lot of freedom,36.37,32,07/2016,20.9139,55.2573,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Art Directors,Freedom to Make Decisions,A lot of freedom,53.43,17,08/2023,22.7068,81.7576,https://www.onetonline.org/link/details/27-1011.00
+Occupations (%),Craft Artists,Freedom to Make Decisions,A lot of freedom,63.64,22,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),"Fine Artists, Including Painters, Sculptors, and Illustrators",Freedom to Make Decisions,A lot of freedom,85.5,17,07/2017,65.7256,94.7705,https://www.onetonline.org/link/details/27-1013.00
+Occupations (%),Special Effects Artists and Animators,Freedom to Make Decisions,A lot of freedom,27.86,21,08/2019,8.8944,60.4359,https://www.onetonline.org/link/details/27-1014.00
+Occupations (%),Commercial and Industrial Designers,Freedom to Make Decisions,A lot of freedom,29.93,18,08/2019,6.9318,71.0181,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,Freedom to Make Decisions,A lot of freedom,24.14,21,08/2024,5.4921,63.5301,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,Freedom to Make Decisions,A lot of freedom,31.82,22,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,Freedom to Make Decisions,A lot of freedom,20.0,25,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Set and Exhibit Designers,Freedom to Make Decisions,A lot of freedom,38.1,21,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,Freedom to Make Decisions,A lot of freedom,14.29,35,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,Freedom to Make Decisions,A lot of freedom,42.04,38,08/2022,21.2963,66.0281,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,Freedom to Make Decisions,A lot of freedom,35.58,19,08/2023,13.1770,66.7765,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,Freedom to Make Decisions,A lot of freedom,32.49,20,08/2019,12.0265,62.8870,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,Freedom to Make Decisions,A lot of freedom,52.64,17,08/2019,25.2907,78.4937,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,Freedom to Make Decisions,A lot of freedom,36.04,24,07/2016,11.3150,71.3361,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,Freedom to Make Decisions,A lot of freedom,23.42,39,08/2019,10.6958,43.8542,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials",Freedom to Make Decisions,A lot of freedom,66.67,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,Freedom to Make Decisions,A lot of freedom,29.73,18,08/2019,12.1566,56.4075,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,Freedom to Make Decisions,A lot of freedom,42.86,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,Freedom to Make Decisions,A lot of freedom,76.73,45,08/2022,55.8593,89.5741,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,Freedom to Make Decisions,A lot of freedom,22.35,49,08/2022,12.8276,36.0193,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio",Freedom to Make Decisions,A lot of freedom,72.0,25,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,Freedom to Make Decisions,A lot of freedom,34.83,17,08/2025,11.2077,69.3559,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists",Freedom to Make Decisions,A lot of freedom,59.48,20,08/2026,34.0256,80.6813,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,Freedom to Make Decisions,A lot of freedom,9.52,21,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,Freedom to Make Decisions,A lot of freedom,74.49,19,08/2026,38.0383,93.2867,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Technical Writers,Freedom to Make Decisions,A lot of freedom,64.69,26,07/2012,36.8300,85.1993,https://www.onetonline.org/link/details/27-3042.00
+Occupations (%),Writers and Authors,Freedom to Make Decisions,A lot of freedom,63.16,19,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers",Freedom to Make Decisions,A lot of freedom,77.27,22,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,Freedom to Make Decisions,A lot of freedom,32.2,20,08/2021,9.8988,67.2540,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,Freedom to Make Decisions,A lot of freedom,47.83,23,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,Freedom to Make Decisions,A lot of freedom,56.41,22,08/2018,24.7785,83.5619,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Broadcast Technicians,Freedom to Make Decisions,A lot of freedom,28.97,12,08/2026,5.9445,72.4729,https://www.onetonline.org/link/details/27-4012.00
+Occupations (%),Sound Engineering Technicians,Freedom to Make Decisions,A lot of freedom,40.0,25,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,Freedom to Make Decisions,A lot of freedom,40.91,22,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),"Camera Operators, Television, Video, and Film",Freedom to Make Decisions,A lot of freedom,20.59,19,08/2019,4.3064,59.8931,https://www.onetonline.org/link/details/27-4031.00
+Occupations (%),Film and Video Editors,Freedom to Make Decisions,A lot of freedom,41.83,20,08/2020,15.6546,73.5942,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,Freedom to Make Decisions,A lot of freedom,88.27,17,08/2026,43.4018,98.6645,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General",Freedom to Make Decisions,A lot of freedom,100.0,20,08/2026,,,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,Freedom to Make Decisions,A lot of freedom,51.85,27,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,Freedom to Make Decisions,A lot of freedom,83.14,22,08/2023,56.2987,94.9700,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,Freedom to Make Decisions,A lot of freedom,94.87,15,08/2024,65.6470,99.4448,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,Freedom to Make Decisions,A lot of freedom,55.17,29,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,Freedom to Make Decisions,A lot of freedom,80.95,21,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,Freedom to Make Decisions,A lot of freedom,28.57,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,Freedom to Make Decisions,A lot of freedom,72.97,37,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,Freedom to Make Decisions,A lot of freedom,29.63,27,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,Freedom to Make Decisions,A lot of freedom,100.0,28,08/2022,,,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,Freedom to Make Decisions,A lot of freedom,50.0,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Freedom to Make Decisions,A lot of freedom,77.27,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,Freedom to Make Decisions,A lot of freedom,82.0,25,08/2020,47.4675,95.8282,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,Freedom to Make Decisions,A lot of freedom,32.99,36,07/2013,20.4378,48.5486,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,Freedom to Make Decisions,A lot of freedom,39.47,38,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Respiratory Therapists,Freedom to Make Decisions,A lot of freedom,72.46,15,08/2026,41.3567,90.7569,https://www.onetonline.org/link/details/29-1126.00
+Occupations (%),Speech-Language Pathologists,Freedom to Make Decisions,A lot of freedom,60.8,21,08/2022,29.2474,85.3333,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,Freedom to Make Decisions,A lot of freedom,36.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,Freedom to Make Decisions,A lot of freedom,71.43,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,Freedom to Make Decisions,A lot of freedom,61.54,26,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,Freedom to Make Decisions,A lot of freedom,75.86,24,08/2020,50.1406,90.7577,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,Freedom to Make Decisions,A lot of freedom,48.63,34,08/2021,23.1138,74.8756,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,Freedom to Make Decisions,A lot of freedom,23.81,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,Freedom to Make Decisions,A lot of freedom,78.26,23,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,Freedom to Make Decisions,A lot of freedom,24.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,Freedom to Make Decisions,A lot of freedom,47.62,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,Freedom to Make Decisions,A lot of freedom,77.78,27,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,Freedom to Make Decisions,A lot of freedom,66.67,33,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,Freedom to Make Decisions,A lot of freedom,82.61,23,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,Freedom to Make Decisions,A lot of freedom,68.18,22,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,Freedom to Make Decisions,A lot of freedom,67.19,20,08/2026,29.5392,90.9142,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,Freedom to Make Decisions,A lot of freedom,99.05,26,08/2021,92.2701,99.8912,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,Freedom to Make Decisions,A lot of freedom,93.33,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),Family Medicine Physicians,Freedom to Make Decisions,A lot of freedom,97.67,21,08/2020,87.6139,99.6000,https://www.onetonline.org/link/details/29-1215.00
+Occupations (%),General Internal Medicine Physicians,Freedom to Make Decisions,A lot of freedom,84.21,21,08/2021,44.8926,97.2143,https://www.onetonline.org/link/details/29-1216.00
+Occupations (%),Neurologists,Freedom to Make Decisions,A lot of freedom,92.34,21,07/2012,68.8815,98.4976,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,Freedom to Make Decisions,A lot of freedom,86.39,18,08/2023,53.3053,97.2447,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General",Freedom to Make Decisions,A lot of freedom,85.33,21,08/2020,39.9021,98.0751,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists",Freedom to Make Decisions,A lot of freedom,84.59,24,08/2020,55.1404,96.0780,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Psychiatrists,Freedom to Make Decisions,A lot of freedom,33.11,17,08/2026,11.8582,64.5569,https://www.onetonline.org/link/details/29-1223.00
+Occupations (%),Radiologists,Freedom to Make Decisions,A lot of freedom,78.7,21,08/2023,52.8791,92.4001,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,Freedom to Make Decisions,A lot of freedom,78.37,27,08/2022,55.3895,91.3609,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,Freedom to Make Decisions,A lot of freedom,70.83,24,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Urologists,Freedom to Make Decisions,A lot of freedom,98.96,15,08/2023,90.8721,99.8894,https://www.onetonline.org/link/details/29-1229.03
+Occupations (%),Physical Medicine and Rehabilitation Physicians,Freedom to Make Decisions,A lot of freedom,88.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,Freedom to Make Decisions,A lot of freedom,63.16,19,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,Freedom to Make Decisions,A lot of freedom,70.97,31,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),"Ophthalmologists, Except Pediatric",Freedom to Make Decisions,A lot of freedom,100.0,15,08/2022,,,https://www.onetonline.org/link/details/29-1241.00
+Occupations (%),Acupuncturists,Freedom to Make Decisions,A lot of freedom,89.66,29,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,Freedom to Make Decisions,A lot of freedom,18.94,17,08/2021,3.7990,58.0134,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,Freedom to Make Decisions,A lot of freedom,80.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,Freedom to Make Decisions,A lot of freedom,51.52,33,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,Freedom to Make Decisions,A lot of freedom,46.62,32,08/2025,28.6126,65.5596,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,Freedom to Make Decisions,A lot of freedom,15.0,20,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,Freedom to Make Decisions,A lot of freedom,57.14,21,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,Freedom to Make Decisions,A lot of freedom,14.29,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,Freedom to Make Decisions,A lot of freedom,28.2,20,08/2026,12.1874,52.6405,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,Freedom to Make Decisions,A lot of freedom,16.0,25,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,42.42,35,07/2014,26.0829,60.6015,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,Freedom to Make Decisions,A lot of freedom,43.76,23,08/2026,19.1128,71.9237,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,Freedom to Make Decisions,A lot of freedom,56.5,40,07/2013,35.3624,75.5050,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,39.29,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,Freedom to Make Decisions,A lot of freedom,39.13,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,Freedom to Make Decisions,A lot of freedom,20.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,Freedom to Make Decisions,A lot of freedom,61.29,31,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,Freedom to Make Decisions,A lot of freedom,32.89,16,08/2021,12.0456,63.6919,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,Freedom to Make Decisions,A lot of freedom,8.68,27,08/2021,1.9659,31.0812,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Psychiatric Technicians,Freedom to Make Decisions,A lot of freedom,3.65,22,08/2023,0.6993,16.9035,https://www.onetonline.org/link/details/29-2053.00
+Occupations (%),Surgical Technologists,Freedom to Make Decisions,A lot of freedom,27.75,19,08/2026,11.1936,53.9242,https://www.onetonline.org/link/details/29-2055.00
+Occupations (%),Veterinary Technologists and Technicians,Freedom to Make Decisions,A lot of freedom,17.62,33,08/2020,6.6786,38.9993,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,Freedom to Make Decisions,A lot of freedom,18.18,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,Freedom to Make Decisions,A lot of freedom,33.02,36,08/2021,18.5618,51.5934,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,Freedom to Make Decisions,A lot of freedom,4.53,26,08/2026,1.4299,13.4433,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing",Freedom to Make Decisions,A lot of freedom,50.0,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,Freedom to Make Decisions,A lot of freedom,57.14,21,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,Freedom to Make Decisions,A lot of freedom,54.12,17,08/2020,24.8170,80.8285,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,Freedom to Make Decisions,A lot of freedom,33.33,30,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,Freedom to Make Decisions,A lot of freedom,26.92,26,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,Freedom to Make Decisions,A lot of freedom,42.71,19,08/2021,19.2609,69.9666,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,Freedom to Make Decisions,A lot of freedom,33.33,21,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Midwives,Freedom to Make Decisions,A lot of freedom,65.09,22,08/2021,43.1918,82.0580,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,Freedom to Make Decisions,A lot of freedom,4.77,15,08/2026,0.7316,25.4240,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Personal Care Aides,Freedom to Make Decisions,A lot of freedom,20.21,24,08/2023,6.3408,48.6476,https://www.onetonline.org/link/details/31-1122.00
+Occupations (%),Nursing Assistants,Freedom to Make Decisions,A lot of freedom,23.52,28,08/2020,8.8152,49.4479,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,Freedom to Make Decisions,A lot of freedom,34.14,31,07/2016,12.5205,65.2550,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Psychiatric Aides,Freedom to Make Decisions,A lot of freedom,30.35,20,08/2023,12.2624,57.5963,https://www.onetonline.org/link/details/31-1133.00
+Occupations (%),Occupational Therapy Assistants,Freedom to Make Decisions,A lot of freedom,54.96,19,08/2022,25.7067,81.1440,https://www.onetonline.org/link/details/31-2011.00
+Occupations (%),Occupational Therapy Aides,Freedom to Make Decisions,A lot of freedom,25.52,18,08/2020,5.8898,65.2174,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Aides,Freedom to Make Decisions,A lot of freedom,18.79,21,08/2023,3.8351,57.3138,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,Freedom to Make Decisions,A lot of freedom,74.07,27,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,Freedom to Make Decisions,A lot of freedom,16.25,18,08/2021,2.5177,59.3160,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,Freedom to Make Decisions,A lot of freedom,16.95,20,08/2021,5.1644,43.3499,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,Freedom to Make Decisions,A lot of freedom,31.28,16,08/2026,9.6375,66.0156,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Medical Transcriptionists,Freedom to Make Decisions,A lot of freedom,24.29,15,08/2021,5.0129,66.1129,https://www.onetonline.org/link/details/31-9094.00
+Occupations (%),Pharmacy Aides,Freedom to Make Decisions,A lot of freedom,0.66,15,08/2026,0.0624,6.5185,https://www.onetonline.org/link/details/31-9095.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,Freedom to Make Decisions,A lot of freedom,8.25,24,08/2020,1.0850,42.4533,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,Freedom to Make Decisions,A lot of freedom,12.0,25,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,Freedom to Make Decisions,A lot of freedom,17.18,17,08/2022,3.4505,54.6405,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,Freedom to Make Decisions,A lot of freedom,11.54,26,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,Freedom to Make Decisions,A lot of freedom,46.84,28,08/2020,25.1649,69.7809,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,Freedom to Make Decisions,A lot of freedom,61.38,30,08/2024,41.3435,78.1863,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,Freedom to Make Decisions,A lot of freedom,52.47,17,08/2026,31.2315,72.8571,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,Freedom to Make Decisions,A lot of freedom,71.44,21,08/2025,30.8145,93.3542,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,Freedom to Make Decisions,A lot of freedom,20.97,28,08/2026,4.5808,59.4549,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,Freedom to Make Decisions,A lot of freedom,59.69,46,08/2022,36.9558,78.9020,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,Freedom to Make Decisions,A lot of freedom,60.51,18,08/2019,34.2029,81.8680,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,Freedom to Make Decisions,A lot of freedom,24.52,17,08/2020,4.9677,66.8789,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,Freedom to Make Decisions,A lot of freedom,49.9,28,08/2023,31.8730,67.9605,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,Freedom to Make Decisions,A lot of freedom,30.82,21,08/2026,16.2556,50.5526,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,Freedom to Make Decisions,A lot of freedom,58.67,21,08/2025,30.2712,82.2798,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,Freedom to Make Decisions,A lot of freedom,39.13,23,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Fish and Game Wardens,Freedom to Make Decisions,A lot of freedom,50.3,20,08/2026,25.7659,74.6934,https://www.onetonline.org/link/details/33-3031.00
+Occupations (%),Police and Sheriff's Patrol Officers,Freedom to Make Decisions,A lot of freedom,43.96,38,08/2026,29.4668,59.5531,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,Freedom to Make Decisions,A lot of freedom,41.57,27,07/2012,21.8166,64.4581,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Transit and Railroad Police,Freedom to Make Decisions,A lot of freedom,69.05,28,07/2017,31.9697,91.3740,https://www.onetonline.org/link/details/33-3052.00
+Occupations (%),Animal Control Workers,Freedom to Make Decisions,A lot of freedom,57.69,26,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,Freedom to Make Decisions,A lot of freedom,64.04,35,07/2015,42.0168,81.3953,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,Freedom to Make Decisions,A lot of freedom,64.19,31,08/2019,32.9747,86.7247,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Security Guards,Freedom to Make Decisions,A lot of freedom,68.02,20,08/2023,35.3904,89.2034,https://www.onetonline.org/link/details/33-9032.00
+Occupations (%),Crossing Guards and Flaggers,Freedom to Make Decisions,A lot of freedom,52.1,32,07/2016,38.2658,65.6124,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Freedom to Make Decisions,A lot of freedom,26.67,33,08/2020,10.7824,52.2619,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,Freedom to Make Decisions,A lot of freedom,7.41,27,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,Freedom to Make Decisions,A lot of freedom,29.77,36,08/2026,15.2368,50.0019,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,Freedom to Make Decisions,A lot of freedom,52.14,31,07/2014,23.6776,79.2810,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,Freedom to Make Decisions,A lot of freedom,4.17,24,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),First-Line Supervisors of Food Preparation and Serving Workers,Freedom to Make Decisions,A lot of freedom,18.04,25,08/2025,4.4976,50.7094,https://www.onetonline.org/link/details/35-1012.00
+Occupations (%),"Cooks, Fast Food",Freedom to Make Decisions,A lot of freedom,14.81,36,08/2026,5.3005,35.0585,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria",Freedom to Make Decisions,A lot of freedom,21.04,49,08/2019,10.2671,38.2858,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household",Freedom to Make Decisions,A lot of freedom,42.31,26,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant",Freedom to Make Decisions,A lot of freedom,36.97,23,08/2025,15.6111,65.0243,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),"Cooks, Short Order",Freedom to Make Decisions,A lot of freedom,47.02,23,08/2025,17.1399,79.1947,https://www.onetonline.org/link/details/35-2015.00
+Occupations (%),Food Preparation Workers,Freedom to Make Decisions,A lot of freedom,5.56,22,08/2024,0.6142,35.9445,https://www.onetonline.org/link/details/35-2021.00
+Occupations (%),Bartenders,Freedom to Make Decisions,A lot of freedom,41.12,25,07/2017,20.3738,65.5893,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Fast Food and Counter Workers,Freedom to Make Decisions,A lot of freedom,73.37,39,08/2025,44.8929,90.3098,https://www.onetonline.org/link/details/35-3023.00
+Occupations (%),Baristas,Freedom to Make Decisions,A lot of freedom,33.0,21,08/2026,12.7348,62.4302,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,Freedom to Make Decisions,A lot of freedom,11.24,40,08/2025,3.9308,28.1652,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant",Freedom to Make Decisions,A lot of freedom,24.58,29,08/2020,9.8771,49.2192,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dining Room and Cafeteria Attendants and Bartender Helpers,Freedom to Make Decisions,A lot of freedom,4.4,17,08/2021,0.6984,23.1628,https://www.onetonline.org/link/details/35-9011.00
+Occupations (%),Dishwashers,Freedom to Make Decisions,A lot of freedom,2.35,24,08/2025,0.5554,9.4113,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Freedom to Make Decisions,A lot of freedom,41.86,23,08/2025,15.9504,73.2073,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,Freedom to Make Decisions,A lot of freedom,13.81,22,08/2020,5.4494,30.8096,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Freedom to Make Decisions,A lot of freedom,50.26,17,08/2021,23.9072,76.4756,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Freedom to Make Decisions,A lot of freedom,51.03,24,08/2023,22.1934,79.2021,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,Freedom to Make Decisions,A lot of freedom,28.64,27,08/2020,15.0212,47.6863,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,Freedom to Make Decisions,A lot of freedom,47.91,43,07/2015,26.8595,69.7239,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),Landscaping and Groundskeeping Workers,Freedom to Make Decisions,A lot of freedom,5.66,27,08/2026,0.8626,29.2795,https://www.onetonline.org/link/details/37-3011.00
+Occupations (%),"Pesticide Handlers, Sprayers, and Applicators, Vegetation",Freedom to Make Decisions,A lot of freedom,72.24,15,08/2026,43.1122,89.9352,https://www.onetonline.org/link/details/37-3012.00
+Occupations (%),Tree Trimmers and Pruners,Freedom to Make Decisions,A lot of freedom,68.49,18,08/2018,36.5463,89.1340,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),First-Line Supervisors of Gambling Services Workers,Freedom to Make Decisions,A lot of freedom,29.95,29,08/2022,9.6258,63.1855,https://www.onetonline.org/link/details/39-1013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Freedom to Make Decisions,A lot of freedom,44.4,36,08/2026,29.2480,60.6772,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),Animal Trainers,Freedom to Make Decisions,A lot of freedom,80.17,39,07/2014,60.7270,91.3534,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,Freedom to Make Decisions,A lot of freedom,27.69,34,08/2019,13.2540,48.9604,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,Freedom to Make Decisions,A lot of freedom,13.25,26,08/2019,4.3658,33.8147,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,Freedom to Make Decisions,A lot of freedom,6.61,27,07/2014,1.0520,32.0378,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,Freedom to Make Decisions,A lot of freedom,31.83,26,08/2020,16.3625,52.7102,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers",Freedom to Make Decisions,A lot of freedom,10.24,20,08/2026,1.2349,51.0040,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,Freedom to Make Decisions,A lot of freedom,3.73,24,08/2020,0.7255,17.0460,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,Freedom to Make Decisions,A lot of freedom,34.79,35,07/2016,14.7941,62.1086,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants",Freedom to Make Decisions,A lot of freedom,14.49,22,08/2026,4.6982,36.7905,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,Freedom to Make Decisions,A lot of freedom,51.77,19,08/2021,34.6303,68.5114,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,Freedom to Make Decisions,A lot of freedom,15.06,21,08/2024,4.4973,40.0304,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),"Morticians, Undertakers, and Funeral Arrangers",Freedom to Make Decisions,A lot of freedom,64.73,24,08/2024,26.4330,90.3636,https://www.onetonline.org/link/details/39-4031.00
+Occupations (%),Barbers,Freedom to Make Decisions,A lot of freedom,66.67,33,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists",Freedom to Make Decisions,A lot of freedom,88.69,14,08/2026,58.0172,97.8016,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance",Freedom to Make Decisions,A lot of freedom,40.0,20,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Manicurists and Pedicurists,Freedom to Make Decisions,A lot of freedom,42.25,21,07/2015,13.4716,77.4658,https://www.onetonline.org/link/details/39-5092.00
+Occupations (%),Shampooers,Freedom to Make Decisions,A lot of freedom,23.77,35,06/2008,8.3175,51.7369,https://www.onetonline.org/link/details/39-5093.00
+Occupations (%),Skincare Specialists,Freedom to Make Decisions,A lot of freedom,47.1,15,08/2025,20.9338,74.9563,https://www.onetonline.org/link/details/39-5094.00
+Occupations (%),Baggage Porters and Bellhops,Freedom to Make Decisions,A lot of freedom,37.79,16,08/2018,11.7691,73.4483,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,Freedom to Make Decisions,A lot of freedom,50.0,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,Freedom to Make Decisions,A lot of freedom,55.28,25,08/2020,27.9402,79.7548,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,Freedom to Make Decisions,A lot of freedom,77.93,19,08/2022,36.4494,95.6001,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,Freedom to Make Decisions,A lot of freedom,27.73,64,08/2018,11.2368,53.7643,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,Freedom to Make Decisions,A lot of freedom,60.0,25,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,Freedom to Make Decisions,A lot of freedom,61.9,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,Freedom to Make Decisions,A lot of freedom,44.29,25,07/2017,17.3181,75.1150,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,Freedom to Make Decisions,A lot of freedom,20.34,31,08/2019,6.2544,49.4082,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,Freedom to Make Decisions,A lot of freedom,47.4,23,08/2018,18.4129,78.2493,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,Freedom to Make Decisions,A lot of freedom,28.9,35,08/2020,11.5842,55.7741,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,Freedom to Make Decisions,A lot of freedom,11.54,20,08/2024,2.4124,40.7560,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,Freedom to Make Decisions,A lot of freedom,8.48,29,08/2019,2.7550,23.2686,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,Freedom to Make Decisions,A lot of freedom,25.54,21,08/2019,11.1256,48.4487,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,Freedom to Make Decisions,A lot of freedom,62.55,18,08/2023,31.0844,86.0857,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,Freedom to Make Decisions,A lot of freedom,29.21,30,08/2018,13.0517,53.1501,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,Freedom to Make Decisions,A lot of freedom,41.33,24,08/2026,23.3967,61.9061,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents",Freedom to Make Decisions,A lot of freedom,46.9,94,08/2022,32.0942,62.2670,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Freedom to Make Decisions,A lot of freedom,34.72,31,08/2026,15.4597,60.7389,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Freedom to Make Decisions,A lot of freedom,60.99,29,07/2014,39.4625,78.9526,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,Freedom to Make Decisions,A lot of freedom,31.09,18,08/2024,14.9476,53.6647,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),Demonstrators and Product Promoters,Freedom to Make Decisions,A lot of freedom,50.37,19,07/2016,26.1490,74.4242,https://www.onetonline.org/link/details/41-9011.00
+Occupations (%),Models,Freedom to Make Decisions,A lot of freedom,25.32,17,08/2021,4.6844,70.0612,https://www.onetonline.org/link/details/41-9012.00
+Occupations (%),Real Estate Brokers,Freedom to Make Decisions,A lot of freedom,86.85,15,08/2026,56.0780,97.1576,https://www.onetonline.org/link/details/41-9021.00
+Occupations (%),Real Estate Sales Agents,Freedom to Make Decisions,A lot of freedom,91.3,23,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,Freedom to Make Decisions,A lot of freedom,64.99,17,08/2022,35.2625,86.3551,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,Freedom to Make Decisions,A lot of freedom,29.89,15,08/2023,10.0985,61.8001,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Freedom to Make Decisions,A lot of freedom,87.5,24,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,Freedom to Make Decisions,A lot of freedom,38.72,44,07/2015,22.4207,58.0018,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service",Freedom to Make Decisions,A lot of freedom,19.19,27,08/2022,6.9483,43.0385,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,Freedom to Make Decisions,A lot of freedom,27.74,17,08/2024,10.0301,56.9427,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,Freedom to Make Decisions,A lot of freedom,8.31,26,08/2018,2.2485,26.3095,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,Freedom to Make Decisions,A lot of freedom,33.49,30,08/2026,16.9952,55.3176,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks",Freedom to Make Decisions,A lot of freedom,26.54,46,07/2017,10.9079,51.5953,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,Freedom to Make Decisions,A lot of freedom,15.11,23,08/2023,4.9466,37.8377,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,Freedom to Make Decisions,A lot of freedom,25.39,24,08/2022,9.9902,51.0655,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Tellers,Freedom to Make Decisions,A lot of freedom,13.63,24,08/2018,4.8683,32.7341,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Brokerage Clerks,Freedom to Make Decisions,A lot of freedom,20.21,19,07/2014,6.7234,47.0926,https://www.onetonline.org/link/details/43-4011.00
+Occupations (%),Correspondence Clerks,Freedom to Make Decisions,A lot of freedom,31.52,17,08/2023,11.0921,62.9427,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks",Freedom to Make Decisions,A lot of freedom,22.43,19,08/2026,5.6061,58.4643,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),Customer Service Representatives,Freedom to Make Decisions,A lot of freedom,20.85,27,08/2022,7.6042,45.7554,https://www.onetonline.org/link/details/43-4051.00
+Occupations (%),"Eligibility Interviewers, Government Programs",Freedom to Make Decisions,A lot of freedom,21.81,27,08/2023,6.0944,54.5243,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,Freedom to Make Decisions,A lot of freedom,17.14,22,08/2025,6.3888,38.5361,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Hotel, Motel, and Resort Desk Clerks",Freedom to Make Decisions,A lot of freedom,39.51,13,08/2026,11.0819,77.3961,https://www.onetonline.org/link/details/43-4081.00
+Occupations (%),"Interviewers, Except Eligibility and Loan",Freedom to Make Decisions,A lot of freedom,45.42,21,08/2021,27.1813,64.9799,https://www.onetonline.org/link/details/43-4111.00
+Occupations (%),"Library Assistants, Clerical",Freedom to Make Decisions,A lot of freedom,39.5,31,08/2018,20.7652,61.9205,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),Loan Interviewers and Clerks,Freedom to Make Decisions,A lot of freedom,16.3,13,08/2026,3.9860,47.7358,https://www.onetonline.org/link/details/43-4131.00
+Occupations (%),New Accounts Clerks,Freedom to Make Decisions,A lot of freedom,0.0,17,08/2020,,,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),Order Clerks,Freedom to Make Decisions,A lot of freedom,23.94,20,08/2023,7.0747,56.5377,https://www.onetonline.org/link/details/43-4151.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping",Freedom to Make Decisions,A lot of freedom,37.91,33,07/2017,14.1101,69.4195,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,Freedom to Make Decisions,A lot of freedom,40.38,32,08/2023,13.6752,74.3301,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Reservation and Transportation Ticket Agents and Travel Clerks,Freedom to Make Decisions,A lot of freedom,29.43,20,07/2013,9.5343,62.2756,https://www.onetonline.org/link/details/43-4181.00
+Occupations (%),Freight Forwarders,Freedom to Make Decisions,A lot of freedom,17.81,17,08/2024,2.4011,65.6057,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,Freedom to Make Decisions,A lot of freedom,79.61,21,07/2016,45.1240,94.8792,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance",Freedom to Make Decisions,A lot of freedom,61.69,20,08/2021,27.7522,87.1018,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),"Meter Readers, Utilities",Freedom to Make Decisions,A lot of freedom,32.02,18,08/2026,9.6155,67.5890,https://www.onetonline.org/link/details/43-5041.00
+Occupations (%),Postal Service Clerks,Freedom to Make Decisions,A lot of freedom,23.47,34,07/2016,8.9548,48.8905,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,Freedom to Make Decisions,A lot of freedom,22.18,44,07/2016,10.9718,39.7330,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Freedom to Make Decisions,A lot of freedom,19.53,44,07/2016,7.1139,43.4734,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks",Freedom to Make Decisions,A lot of freedom,66.4,25,08/2022,44.8688,82.7601,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Shipping, Receiving, and Inventory Clerks",Freedom to Make Decisions,A lot of freedom,25.65,22,08/2019,6.5878,62.7844,https://www.onetonline.org/link/details/43-5071.00
+Occupations (%),"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Freedom to Make Decisions,A lot of freedom,28.17,31,08/2018,9.5591,59.2773,https://www.onetonline.org/link/details/43-5111.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,Freedom to Make Decisions,A lot of freedom,42.91,45,07/2017,21.7482,67.0217,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,Freedom to Make Decisions,A lot of freedom,21.74,22,08/2024,5.2848,58.0501,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,Freedom to Make Decisions,A lot of freedom,33.92,29,08/2021,17.1985,55.9163,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Freedom to Make Decisions,A lot of freedom,26.57,54,08/2019,12.6585,47.4570,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Word Processors and Typists,Freedom to Make Decisions,A lot of freedom,25.53,16,08/2026,8.1695,56.9196,https://www.onetonline.org/link/details/43-9022.00
+Occupations (%),Desktop Publishers,Freedom to Make Decisions,A lot of freedom,37.73,22,08/2021,18.2667,62.1639,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,Freedom to Make Decisions,A lot of freedom,29.46,50,08/2022,14.5034,50.6983,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service",Freedom to Make Decisions,A lot of freedom,29.07,31,07/2016,7.4646,67.5567,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General",Freedom to Make Decisions,A lot of freedom,13.5,82,08/2018,6.4732,26.0278,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer",Freedom to Make Decisions,A lot of freedom,9.99,19,07/2017,2.5476,32.0180,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,Freedom to Make Decisions,A lot of freedom,25.73,18,07/2016,6.3607,63.8486,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,Freedom to Make Decisions,A lot of freedom,35.6,37,07/2015,14.0738,65.1052,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Freedom to Make Decisions,A lot of freedom,56.25,97,08/2022,42.2873,69.2938,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,Freedom to Make Decisions,A lot of freedom,65.01,31,07/2013,43.5751,81.7143,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),Animal Breeders,Freedom to Make Decisions,A lot of freedom,94.36,17,08/2018,73.7201,99.0089,https://www.onetonline.org/link/details/45-2021.00
+Occupations (%),"Graders and Sorters, Agricultural Products",Freedom to Make Decisions,A lot of freedom,1.82,20,07/2017,0.2075,14.1635,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,Freedom to Make Decisions,A lot of freedom,27.04,24,08/2019,9.3222,57.1805,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Freedom to Make Decisions,A lot of freedom,23.68,51,08/2022,11.3345,42.9506,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals",Freedom to Make Decisions,A lot of freedom,53.9,26,08/2019,22.9554,82.1070,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,Freedom to Make Decisions,A lot of freedom,60.0,20,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Forest and Conservation Workers,Freedom to Make Decisions,A lot of freedom,32.89,21,08/2023,12.9802,61.6845,https://www.onetonline.org/link/details/45-4011.00
+Occupations (%),Fallers,Freedom to Make Decisions,A lot of freedom,97.27,13,08/2026,77.4887,99.7298,https://www.onetonline.org/link/details/45-4021.00
+Occupations (%),Logging Equipment Operators,Freedom to Make Decisions,A lot of freedom,26.07,18,07/2017,9.1848,55.1540,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,Freedom to Make Decisions,A lot of freedom,71.24,27,07/2017,44.4510,88.4678,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,Freedom to Make Decisions,A lot of freedom,60.11,33,08/2020,31.9287,82.8770,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,Freedom to Make Decisions,A lot of freedom,70.04,19,08/2024,40.9352,88.7422,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Boilermakers,Freedom to Make Decisions,A lot of freedom,10.65,17,08/2025,1.4575,49.0119,https://www.onetonline.org/link/details/47-2011.00
+Occupations (%),Brickmasons and Blockmasons,Freedom to Make Decisions,A lot of freedom,12.18,16,08/2018,2.4479,43.4078,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Stonemasons,Freedom to Make Decisions,A lot of freedom,41.37,18,08/2025,18.2522,69.0373,https://www.onetonline.org/link/details/47-2022.00
+Occupations (%),Carpenters,Freedom to Make Decisions,A lot of freedom,27.44,42,08/2022,8.8018,59.7126,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,Freedom to Make Decisions,A lot of freedom,87.13,22,07/2011,72.3156,94.6097,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),Floor Sanders and Finishers,Freedom to Make Decisions,A lot of freedom,45.07,18,08/2021,15.8852,78.0887,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,Freedom to Make Decisions,A lot of freedom,26.52,21,08/2023,9.3712,55.7532,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,Freedom to Make Decisions,A lot of freedom,23.71,17,08/2018,8.1377,52.1537,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,Freedom to Make Decisions,A lot of freedom,18.07,23,07/2015,4.5851,50.2984,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,Freedom to Make Decisions,A lot of freedom,0.64,21,08/2020,0.1349,2.9960,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators",Freedom to Make Decisions,A lot of freedom,18.77,15,08/2020,5.0776,49.9484,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,Freedom to Make Decisions,A lot of freedom,31.0,24,08/2018,12.1975,59.2232,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Drywall and Ceiling Tile Installers,Freedom to Make Decisions,A lot of freedom,53.71,15,08/2026,29.4406,76.3331,https://www.onetonline.org/link/details/47-2081.00
+Occupations (%),Tapers,Freedom to Make Decisions,A lot of freedom,28.21,15,08/2026,6.7459,68.0870,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Glaziers,Freedom to Make Decisions,A lot of freedom,32.66,26,08/2023,15.8396,55.5477,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall",Freedom to Make Decisions,A lot of freedom,30.21,22,07/2015,9.7011,63.5577,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical",Freedom to Make Decisions,A lot of freedom,49.77,32,08/2023,31.2274,68.3761,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),Paperhangers,Freedom to Make Decisions,A lot of freedom,41.05,28,06/2008,15.6381,72.3443,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),Pipelayers,Freedom to Make Decisions,A lot of freedom,22.41,14,08/2025,3.8858,67.3595,https://www.onetonline.org/link/details/47-2151.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters",Freedom to Make Decisions,A lot of freedom,60.68,45,08/2022,42.0847,76.6205,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,Freedom to Make Decisions,A lot of freedom,76.92,16,07/2015,43.8446,93.4354,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Plasterers and Stucco Masons,Freedom to Make Decisions,A lot of freedom,19.96,22,07/2015,4.2956,58.0716,https://www.onetonline.org/link/details/47-2161.00
+Occupations (%),Reinforcing Iron and Rebar Workers,Freedom to Make Decisions,A lot of freedom,20.64,22,07/2015,5.9177,51.8029,https://www.onetonline.org/link/details/47-2171.00
+Occupations (%),Roofers,Freedom to Make Decisions,A lot of freedom,2.54,17,08/2026,0.2278,22.9518,https://www.onetonline.org/link/details/47-2181.00
+Occupations (%),Sheet Metal Workers,Freedom to Make Decisions,A lot of freedom,13.38,15,08/2023,3.4249,40.2231,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Structural Iron and Steel Workers,Freedom to Make Decisions,A lot of freedom,47.75,13,08/2026,22.8470,73.8272,https://www.onetonline.org/link/details/47-2221.00
+Occupations (%),Solar Photovoltaic Installers,Freedom to Make Decisions,A lot of freedom,42.14,24,08/2024,19.3934,68.7874,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Freedom to Make Decisions,A lot of freedom,18.64,23,07/2013,6.0221,45.0331,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,Freedom to Make Decisions,A lot of freedom,31.62,20,07/2013,9.5917,66.8283,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,Freedom to Make Decisions,A lot of freedom,15.58,24,08/2023,3.9847,45.0684,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Freedom to Make Decisions,A lot of freedom,8.27,29,06/2007,2.0606,27.8427,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",Freedom to Make Decisions,A lot of freedom,49.86,12,08/2026,19.0366,80.7961,https://www.onetonline.org/link/details/47-3015.00
+Occupations (%),Helpers--Roofers,Freedom to Make Decisions,A lot of freedom,11.42,17,08/2026,1.7597,48.1322,https://www.onetonline.org/link/details/47-3016.00
+Occupations (%),Construction and Building Inspectors,Freedom to Make Decisions,A lot of freedom,68.0,25,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,Freedom to Make Decisions,A lot of freedom,37.93,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,Freedom to Make Decisions,A lot of freedom,31.25,19,08/2023,13.0878,57.8400,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,Freedom to Make Decisions,A lot of freedom,30.35,18,08/2019,22.5430,39.4733,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,Freedom to Make Decisions,A lot of freedom,57.12,14,08/2026,33.6562,77.7719,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,Freedom to Make Decisions,A lot of freedom,13.11,28,07/2017,3.0384,42.0806,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,Freedom to Make Decisions,A lot of freedom,36.11,16,08/2026,11.0411,72.0218,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,Freedom to Make Decisions,A lot of freedom,50.08,23,07/2017,22.6028,77.5134,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,Freedom to Make Decisions,A lot of freedom,11.01,19,06/2008,1.8738,44.5099,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,Freedom to Make Decisions,A lot of freedom,13.04,23,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Derrick Operators, Oil and Gas",Freedom to Make Decisions,A lot of freedom,23.19,12,08/2026,6.1895,58.0217,https://www.onetonline.org/link/details/47-5011.00
+Occupations (%),"Rotary Drill Operators, Oil and Gas",Freedom to Make Decisions,A lot of freedom,42.53,26,12/2005,24.0493,63.3635,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Service Unit Operators, Oil and Gas",Freedom to Make Decisions,A lot of freedom,20.24,18,07/2013,4.1603,59.7469,https://www.onetonline.org/link/details/47-5013.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining",Freedom to Make Decisions,A lot of freedom,33.83,26,07/2013,19.5688,51.7868,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas",Freedom to Make Decisions,A lot of freedom,65.68,20,07/2017,43.6166,82.5553,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters",Freedom to Make Decisions,A lot of freedom,25.0,24,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,Freedom to Make Decisions,A lot of freedom,36.22,21,07/2016,14.5686,65.4187,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining",Freedom to Make Decisions,A lot of freedom,12.82,15,07/2017,1.5334,58.1553,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining",Freedom to Make Decisions,A lot of freedom,17.0,38,08/2022,6.9905,35.8158,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Rock Splitters, Quarry",Freedom to Make Decisions,A lot of freedom,14.88,14,06/2008,4.4080,39.8453,https://www.onetonline.org/link/details/47-5051.00
+Occupations (%),"Roustabouts, Oil and Gas",Freedom to Make Decisions,A lot of freedom,28.44,17,08/2023,8.2176,63.8129,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers",Freedom to Make Decisions,A lot of freedom,54.04,45,08/2021,36.9034,70.2683,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers",Freedom to Make Decisions,A lot of freedom,24.45,22,08/2022,9.0126,51.3860,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers",Freedom to Make Decisions,A lot of freedom,49.79,22,08/2026,21.0336,78.6872,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),Avionics Technicians,Freedom to Make Decisions,A lot of freedom,45.11,12,08/2026,14.5794,79.8226,https://www.onetonline.org/link/details/49-2091.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers",Freedom to Make Decisions,A lot of freedom,42.06,24,07/2017,17.4661,71.3445,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment",Freedom to Make Decisions,A lot of freedom,31.15,17,08/2019,9.5123,66.0720,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Commercial and Industrial Equipment",Freedom to Make Decisions,A lot of freedom,45.74,20,08/2021,24.2168,68.9741,https://www.onetonline.org/link/details/49-2094.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Freedom to Make Decisions,A lot of freedom,22.45,27,07/2017,6.0242,56.6571,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),"Electronic Equipment Installers and Repairers, Motor Vehicles",Freedom to Make Decisions,A lot of freedom,30.22,23,07/2016,7.7566,69.0480,https://www.onetonline.org/link/details/49-2096.00
+Occupations (%),Audiovisual Equipment Installers and Repairers,Freedom to Make Decisions,A lot of freedom,30.35,15,08/2023,9.7211,63.8146,https://www.onetonline.org/link/details/49-2097.00
+Occupations (%),Aircraft Mechanics and Service Technicians,Freedom to Make Decisions,A lot of freedom,42.49,21,08/2025,22.3319,65.4938,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,Freedom to Make Decisions,A lot of freedom,58.15,16,08/2019,29.6171,82.1052,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Glass Installers and Repairers,Freedom to Make Decisions,A lot of freedom,17.64,16,07/2014,3.6007,55.1130,https://www.onetonline.org/link/details/49-3022.00
+Occupations (%),Automotive Service Technicians and Mechanics,Freedom to Make Decisions,A lot of freedom,42.24,23,08/2026,21.7377,65.8089,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,Freedom to Make Decisions,A lot of freedom,45.04,27,08/2022,18.9680,74.1541,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines",Freedom to Make Decisions,A lot of freedom,47.52,49,07/2017,27.8487,67.9871,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,Freedom to Make Decisions,A lot of freedom,35.08,28,08/2019,16.0855,60.3748,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,Freedom to Make Decisions,A lot of freedom,59.18,32,07/2015,35.7347,79.0808,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,Freedom to Make Decisions,A lot of freedom,44.19,16,08/2021,17.9294,74.1527,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Bicycle Repairers,Freedom to Make Decisions,A lot of freedom,65.3,12,08/2026,31.4847,88.5113,https://www.onetonline.org/link/details/49-3091.00
+Occupations (%),Recreational Vehicle Service Technicians,Freedom to Make Decisions,A lot of freedom,42.82,21,08/2025,20.7330,68.2013,https://www.onetonline.org/link/details/49-3092.00
+Occupations (%),Tire Repairers and Changers,Freedom to Make Decisions,A lot of freedom,27.36,14,08/2026,10.8144,53.9207,https://www.onetonline.org/link/details/49-3093.00
+Occupations (%),Mechanical Door Repairers,Freedom to Make Decisions,A lot of freedom,59.07,17,08/2026,26.8902,84.9878,https://www.onetonline.org/link/details/49-9011.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door",Freedom to Make Decisions,A lot of freedom,39.83,33,07/2017,21.1703,61.9930,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Freedom to Make Decisions,A lot of freedom,42.07,16,08/2026,21.3037,66.0737,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,Freedom to Make Decisions,A lot of freedom,69.95,26,08/2018,47.5506,85.6625,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,Freedom to Make Decisions,A lot of freedom,27.13,25,08/2021,11.3708,51.9241,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery",Freedom to Make Decisions,A lot of freedom,56.63,22,08/2024,29.4261,80.3479,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,Freedom to Make Decisions,A lot of freedom,13.64,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),"Refractory Materials Repairers, Except Brickmasons",Freedom to Make Decisions,A lot of freedom,26.04,24,06/2007,9.8592,53.1363,https://www.onetonline.org/link/details/49-9045.00
+Occupations (%),Telecommunications Line Installers and Repairers,Freedom to Make Decisions,A lot of freedom,73.24,20,08/2026,47.2789,89.3081,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,Freedom to Make Decisions,A lot of freedom,62.53,19,07/2015,38.8594,81.4202,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,Freedom to Make Decisions,A lot of freedom,56.19,27,08/2023,32.3426,77.4878,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,Freedom to Make Decisions,A lot of freedom,77.27,22,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),Watch and Clock Repairers,Freedom to Make Decisions,A lot of freedom,62.93,18,08/2018,27.0609,88.5947,https://www.onetonline.org/link/details/49-9064.00
+Occupations (%),"Maintenance and Repair Workers, General",Freedom to Make Decisions,A lot of freedom,41.79,54,08/2021,17.3817,71.0133,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,Freedom to Make Decisions,A lot of freedom,34.39,30,08/2021,11.1377,68.6717,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers",Freedom to Make Decisions,A lot of freedom,84.43,26,07/2017,57.8290,95.5412,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,Freedom to Make Decisions,A lot of freedom,21.16,19,08/2026,6.5261,50.7834,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,Freedom to Make Decisions,A lot of freedom,38.46,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Riggers,Freedom to Make Decisions,A lot of freedom,37.96,17,08/2020,10.5988,75.9463,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),Signal and Track Switch Repairers,Freedom to Make Decisions,A lot of freedom,60.28,18,08/2021,37.5458,79.3057,https://www.onetonline.org/link/details/49-9097.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers",Freedom to Make Decisions,A lot of freedom,26.1,31,08/2020,11.1571,49.8353,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,Freedom to Make Decisions,A lot of freedom,49.04,22,08/2020,31.7635,66.5545,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,Freedom to Make Decisions,A lot of freedom,50.75,35,08/2020,34.3599,66.9877,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Freedom to Make Decisions,A lot of freedom,14.26,33,07/2015,4.1900,38.7568,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),"Coil Winders, Tapers, and Finishers",Freedom to Make Decisions,A lot of freedom,45.68,18,07/2017,36.2888,55.3809,https://www.onetonline.org/link/details/51-2021.00
+Occupations (%),Electromechanical Equipment Assemblers,Freedom to Make Decisions,A lot of freedom,24.89,22,07/2017,6.6530,60.6381,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,Freedom to Make Decisions,A lot of freedom,24.57,38,07/2014,9.5029,50.2674,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,Freedom to Make Decisions,A lot of freedom,30.85,32,08/2024,13.8026,55.4157,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,Freedom to Make Decisions,A lot of freedom,1.57,22,08/2020,0.3092,7.6087,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Team Assemblers,Freedom to Make Decisions,A lot of freedom,26.83,33,08/2020,13.5724,46.1268,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Butchers and Meat Cutters,Freedom to Make Decisions,A lot of freedom,38.68,24,07/2016,17.9849,64.4669,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers",Freedom to Make Decisions,A lot of freedom,10.13,16,07/2017,2.0860,37.3634,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,Freedom to Make Decisions,A lot of freedom,27.54,16,07/2017,9.5029,57.9022,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Freedom to Make Decisions,A lot of freedom,41.37,27,07/2017,17.0010,70.8531,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Cooking Machine Operators and Tenders,Freedom to Make Decisions,A lot of freedom,75.17,20,08/2021,34.5462,94.5567,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,46.24,17,08/2026,21.8214,72.6059,https://www.onetonline.org/link/details/51-4022.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,36.61,28,08/2018,15.3832,64.7216,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,10.57,17,08/2025,1.4005,49.5955,https://www.onetonline.org/link/details/51-4031.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,39.68,32,08/2022,16.2781,68.9920,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,37.84,22,08/2023,22.2849,56.3827,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,Freedom to Make Decisions,A lot of freedom,38.46,31,08/2020,24.2554,54.9427,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),Metal-Refining Furnace Operators and Tenders,Freedom to Make Decisions,A lot of freedom,48.41,22,08/2018,23.5916,74.0333,https://www.onetonline.org/link/details/51-4051.00
+Occupations (%),"Pourers and Casters, Metal",Freedom to Make Decisions,A lot of freedom,14.81,22,08/2024,4.0778,41.5422,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,44.56,19,08/2025,20.9946,70.8567,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,17.54,19,08/2026,5.5108,43.6783,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),Foundry Mold and Coremakers,Freedom to Make Decisions,A lot of freedom,26.81,21,08/2023,11.2744,51.3524,https://www.onetonline.org/link/details/51-4071.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,42.58,31,07/2016,21.2812,67.0422,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,23.15,16,08/2021,7.3297,53.4193,https://www.onetonline.org/link/details/51-4081.00
+Occupations (%),Tool and Die Makers,Freedom to Make Decisions,A lot of freedom,82.64,18,08/2021,62.1228,93.2532,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers",Freedom to Make Decisions,A lot of freedom,23.82,42,08/2022,12.6670,40.2593,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,23.15,26,08/2024,11.1482,41.9802,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,11.76,24,07/2016,2.3171,42.8142,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,12.99,19,08/2018,2.8992,42.7572,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Freedom to Make Decisions,A lot of freedom,38.69,29,07/2016,21.1154,59.8050,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),Prepress Technicians and Workers,Freedom to Make Decisions,A lot of freedom,29.97,29,07/2016,12.5059,56.1555,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,Freedom to Make Decisions,A lot of freedom,51.68,21,08/2020,27.7603,74.8602,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,Freedom to Make Decisions,A lot of freedom,29.88,25,07/2015,10.3683,61.0804,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,Freedom to Make Decisions,A lot of freedom,18.34,29,08/2026,6.1325,43.5659,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),"Pressers, Textile, Garment, and Related Materials",Freedom to Make Decisions,A lot of freedom,3.62,22,07/2017,1.0582,11.6618,https://www.onetonline.org/link/details/51-6021.00
+Occupations (%),Sewing Machine Operators,Freedom to Make Decisions,A lot of freedom,9.22,38,07/2017,3.2323,23.5883,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe Machine Operators and Tenders,Freedom to Make Decisions,A lot of freedom,25.41,20,08/2024,6.8017,61.3826,https://www.onetonline.org/link/details/51-6042.00
+Occupations (%),"Tailors, Dressmakers, and Custom Sewers",Freedom to Make Decisions,A lot of freedom,57.66,21,08/2020,23.1097,86.0579,https://www.onetonline.org/link/details/51-6052.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,Freedom to Make Decisions,A lot of freedom,9.32,15,08/2023,1.6479,38.6674,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,8.5,21,08/2019,1.2753,40.0512,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,27.78,21,08/2023,12.0833,51.8501,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,5.41,22,08/2019,0.6557,33.1413,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Freedom to Make Decisions,A lot of freedom,7.08,18,08/2019,1.1235,33.7866,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,Freedom to Make Decisions,A lot of freedom,51.7,20,07/2016,30.5326,72.2719,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,Freedom to Make Decisions,A lot of freedom,31.93,18,07/2016,9.6906,67.2196,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Furniture Finishers,Freedom to Make Decisions,A lot of freedom,28.29,21,07/2017,9.5703,59.5133,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Model Makers, Wood",Freedom to Make Decisions,A lot of freedom,26.51,15,08/2024,7.9306,60.1642,https://www.onetonline.org/link/details/51-7031.00
+Occupations (%),"Patternmakers, Wood",Freedom to Make Decisions,A lot of freedom,50.8,24,08/2021,31.6982,69.6663,https://www.onetonline.org/link/details/51-7032.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood",Freedom to Make Decisions,A lot of freedom,32.82,19,07/2013,11.1002,65.6604,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Freedom to Make Decisions,A lot of freedom,34.74,28,07/2015,17.2376,57.6368,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,Freedom to Make Decisions,A lot of freedom,12.34,41,07/2014,4.8168,28.1266,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,Freedom to Make Decisions,A lot of freedom,47.19,18,08/2024,22.5027,73.3343,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,Freedom to Make Decisions,A lot of freedom,28.53,18,08/2024,8.7011,62.5786,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,Freedom to Make Decisions,A lot of freedom,65.33,47,08/2020,41.9619,83.0832,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,Freedom to Make Decisions,A lot of freedom,14.02,32,08/2024,4.2616,37.3940,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,Freedom to Make Decisions,A lot of freedom,41.66,21,08/2023,18.2850,69.5047,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,Freedom to Make Decisions,A lot of freedom,29.17,24,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Chemical Plant and System Operators,Freedom to Make Decisions,A lot of freedom,26.04,21,08/2026,8.5989,56.8485,https://www.onetonline.org/link/details/51-8091.00
+Occupations (%),Gas Plant Operators,Freedom to Make Decisions,A lot of freedom,38.29,22,08/2023,18.2015,63.3705,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Freedom to Make Decisions,A lot of freedom,29.58,26,08/2023,18.4337,43.8439,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,Freedom to Make Decisions,A lot of freedom,43.62,22,07/2016,19.8870,70.6901,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),Chemical Equipment Operators and Tenders,Freedom to Make Decisions,A lot of freedom,36.18,13,08/2026,20.2016,55.9383,https://www.onetonline.org/link/details/51-9011.00
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,5.99,12,08/2026,0.7647,34.5205,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,37.24,16,08/2024,19.3235,59.5236,https://www.onetonline.org/link/details/51-9021.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,43.88,18,08/2023,25.8434,63.6998,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand",Freedom to Make Decisions,A lot of freedom,18.91,16,08/2019,2.6874,66.3267,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Cutting and Slicing Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,20.17,17,08/2026,4.7947,55.8995,https://www.onetonline.org/link/details/51-9032.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,17.49,40,07/2016,6.4525,39.4553,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Freedom to Make Decisions,A lot of freedom,32.12,24,07/2015,15.2605,55.4220,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers",Freedom to Make Decisions,A lot of freedom,49.09,22,08/2020,29.4971,68.9598,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,Freedom to Make Decisions,A lot of freedom,71.11,18,08/2025,32.1327,92.7494,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Dental Laboratory Technicians,Freedom to Make Decisions,A lot of freedom,40.93,21,08/2022,19.6715,66.2187,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,Freedom to Make Decisions,A lot of freedom,16.97,15,08/2026,3.7551,51.7029,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,Freedom to Make Decisions,A lot of freedom,28.25,28,07/2015,11.4185,54.6073,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,Freedom to Make Decisions,A lot of freedom,14.59,29,07/2017,5.2475,34.4956,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,23.65,37,08/2022,7.7813,53.1994,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,Freedom to Make Decisions,A lot of freedom,24.29,14,08/2026,5.3111,64.7275,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,Freedom to Make Decisions,A lot of freedom,24.24,19,07/2017,6.8434,58.2308,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,Freedom to Make Decisions,A lot of freedom,38.63,32,08/2023,20.6498,60.3504,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,Freedom to Make Decisions,A lot of freedom,39.84,24,08/2025,16.2803,69.2796,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,Freedom to Make Decisions,A lot of freedom,40.16,22,07/2015,15.7489,70.6642,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",Freedom to Make Decisions,A lot of freedom,30.53,17,07/2017,6.9681,72.0533,https://www.onetonline.org/link/details/51-9192.00
+Occupations (%),Cooling and Freezing Equipment Operators and Tenders,Freedom to Make Decisions,A lot of freedom,23.66,20,07/2017,5.7024,61.3701,https://www.onetonline.org/link/details/51-9193.00
+Occupations (%),Etchers and Engravers,Freedom to Make Decisions,A lot of freedom,50.72,23,07/2017,27.3810,73.7475,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing",Freedom to Make Decisions,A lot of freedom,20.62,32,07/2015,8.4411,42.2728,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers",Freedom to Make Decisions,A lot of freedom,52.17,23,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing",Freedom to Make Decisions,A lot of freedom,87.74,17,08/2020,64.7390,96.5405,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders",Freedom to Make Decisions,A lot of freedom,19.15,28,08/2018,4.3482,55.2443,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,Freedom to Make Decisions,A lot of freedom,20.3,16,08/2020,3.2429,65.9354,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,Freedom to Make Decisions,A lot of freedom,47.62,21,08/2026,18.2502,78.7279,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Recycling Coordinators,Freedom to Make Decisions,A lot of freedom,61.11,19,07/2014,32.6684,83.5741,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Freedom to Make Decisions,A lot of freedom,69.43,17,08/2023,30.2849,92.2316,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers",Freedom to Make Decisions,A lot of freedom,57.68,30,08/2021,36.5869,76.3034,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Commercial Pilots,Freedom to Make Decisions,A lot of freedom,80.63,19,08/2024,60.2265,91.9655,https://www.onetonline.org/link/details/53-2012.00
+Occupations (%),Air Traffic Controllers,Freedom to Make Decisions,A lot of freedom,58.86,54,07/2014,42.0933,73.7974,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,Freedom to Make Decisions,A lot of freedom,82.23,25,08/2021,56.1347,94.3643,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,Freedom to Make Decisions,A lot of freedom,59.35,23,08/2021,26.9530,85.2438,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Freedom to Make Decisions,A lot of freedom,43.2,23,08/2026,24.8047,63.6751,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Driver/Sales Workers,Freedom to Make Decisions,A lot of freedom,42.87,15,08/2020,19.3233,70.1508,https://www.onetonline.org/link/details/53-3031.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,Freedom to Make Decisions,A lot of freedom,64.89,41,08/2022,44.9510,80.7083,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,Freedom to Make Decisions,A lot of freedom,28.02,29,08/2023,15.5345,45.1785,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School",Freedom to Make Decisions,A lot of freedom,43.95,32,08/2026,22.2877,68.1859,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity",Freedom to Make Decisions,A lot of freedom,29.78,34,08/2018,13.7044,53.1019,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Locomotive Engineers,Freedom to Make Decisions,A lot of freedom,41.81,20,08/2026,18.4651,69.5103,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers",Freedom to Make Decisions,A lot of freedom,39.82,30,08/2021,20.7693,62.5542,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",Freedom to Make Decisions,A lot of freedom,20.77,17,08/2026,5.7849,52.8245,https://www.onetonline.org/link/details/53-4022.00
+Occupations (%),Subway and Streetcar Operators,Freedom to Make Decisions,A lot of freedom,16.15,29,08/2021,6.2130,35.8871,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,Freedom to Make Decisions,A lot of freedom,31.49,15,08/2026,12.2385,60.2442,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels",Freedom to Make Decisions,A lot of freedom,67.9,84,08/2022,53.8160,79.3390,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,Freedom to Make Decisions,A lot of freedom,97.57,17,08/2023,86.1204,99.6166,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,Freedom to Make Decisions,A lot of freedom,39.16,15,08/2024,16.0663,68.4019,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,Freedom to Make Decisions,A lot of freedom,35.0,20,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,Freedom to Make Decisions,A lot of freedom,4.69,23,07/2015,0.8337,22.3443,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,Freedom to Make Decisions,A lot of freedom,60.31,29,07/2016,35.0641,81.0437,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,Freedom to Make Decisions,A lot of freedom,5.98,13,08/2026,1.3026,23.4546,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,Freedom to Make Decisions,A lot of freedom,30.04,12,08/2026,10.8327,60.2852,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,Freedom to Make Decisions,A lot of freedom,59.21,16,08/2021,31.5626,82.0464,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",Freedom to Make Decisions,A lot of freedom,45.96,14,08/2026,19.6391,74.7456,https://www.onetonline.org/link/details/53-6051.07
+Occupations (%),Passenger Attendants,Freedom to Make Decisions,A lot of freedom,36.96,15,08/2026,26.4666,48.8478,https://www.onetonline.org/link/details/53-6061.00
+Occupations (%),Dredge Operators,Freedom to Make Decisions,A lot of freedom,38.51,19,06/2008,11.1733,75.7205,https://www.onetonline.org/link/details/53-7031.00
+Occupations (%),Hoist and Winch Operators,Freedom to Make Decisions,A lot of freedom,15.9,13,08/2026,3.1307,52.5130,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),"Laborers and Freight, Stock, and Material Movers, Hand",Freedom to Make Decisions,A lot of freedom,35.7,26,08/2024,23.9363,49.4817,https://www.onetonline.org/link/details/53-7062.00
+Occupations (%),Recycling and Reclamation Workers,Freedom to Make Decisions,A lot of freedom,33.63,29,07/2012,16.7579,56.0497,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,Freedom to Make Decisions,A lot of freedom,17.81,39,07/2016,8.7633,32.8241,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand",Freedom to Make Decisions,A lot of freedom,11.5,22,08/2020,3.0265,35.1155,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,Freedom to Make Decisions,A lot of freedom,20.22,31,08/2026,7.5358,44.0753,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,Freedom to Make Decisions,A lot of freedom,44.95,18,07/2017,25.1355,66.5149,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),"Pump Operators, Except Wellhead Pumpers",Freedom to Make Decisions,A lot of freedom,31.24,29,08/2021,11.3552,61.7128,https://www.onetonline.org/link/details/53-7072.00
+Occupations (%),Wellhead Pumpers,Freedom to Make Decisions,A lot of freedom,61.95,19,08/2019,33.8797,83.8029,https://www.onetonline.org/link/details/53-7073.00
+Occupations (%),Refuse and Recyclable Material Collectors,Freedom to Make Decisions,A lot of freedom,35.48,19,08/2023,10.8752,71.2521,https://www.onetonline.org/link/details/53-7081.00
+Occupations (%),"Tank Car, Truck, and Ship Loaders",Freedom to Make Decisions,A lot of freedom,33.61,31,08/2019,18.9468,52.2916,https://www.onetonline.org/link/details/53-7121.00
+Work context,General and Operations Managers,Freedom to Make Decisions,A lot of freedom,86.02,22,08/2023,51.3021,97.2949,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,Freedom to Make Decisions,A lot of freedom,27.27,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Work context,General and Operations Managers,Frequency of Decision Making,Every day,93.36,22,08/2023,69.3503,98.8701,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,Frequency of Decision Making,Every day,33.33,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Work context,General and Operations Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,72.73,22,08/2023,43.6335,90.1814,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,39.39,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Work context,General and Operations Managers,Consequence of Error,Extremely serious,6.13,22,08/2023,1.4318,22.6837,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,Consequence of Error,Extremely serious,9.09,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Work context,General and Operations Managers,Importance of Being Exact or Accurate,Extremely important,47.46,22,08/2023,21.7196,74.6207,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,Importance of Being Exact or Accurate,Extremely important,42.42,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Work context,General and Operations Managers,Work With or Contribute to a Work Group or Team,Extremely important,79.43,21,08/2023,48.4888,94.0627,https://www.onetonline.org/link/details/11-1021.00
+Work context,Project Management Specialists,Work With or Contribute to a Work Group or Team,Extremely important,66.67,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Response distribution (%),General and Operations Managers,Freedom to Make Decisions,No freedom,0.0,22,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+Response distribution (%),General and Operations Managers,Freedom to Make Decisions,Very little freedom,2.29,22,08/2023,0.2709,16.8048,https://www.onetonline.org/link/details/11-1021.00
+Response distribution (%),General and Operations Managers,Freedom to Make Decisions,Limited freedom,0.33,22,08/2023,0.0388,2.7183,https://www.onetonline.org/link/details/11-1021.00
+Response distribution (%),General and Operations Managers,Freedom to Make Decisions,Some freedom,11.36,22,08/2023,1.6014,50.2215,https://www.onetonline.org/link/details/11-1021.00
+Response distribution (%),General and Operations Managers,Freedom to Make Decisions,A lot of freedom,86.02,22,08/2023,51.3021,97.2949,https://www.onetonline.org/link/details/11-1021.00
+Importance (1 to 5),General and Operations Managers,"Review financial statements, sales or activity reports, or other performance data to measure productivity or goal achievement or to identify areas needing cost reduction or program improvement.",Incumbent,4.18,76,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+Importance (1 to 5),General and Operations Managers,"Direct and coordinate activities of businesses or departments concerned with the production, pricing, sales, or distribution of products.",Incumbent,4.14,64,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+Importance (1 to 5),General and Operations Managers,"Manage the movement of goods into and out of production facilities to ensure efficiency, effectiveness, or sustainability of operations.",Incumbent,4.03,39,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+Importance (1 to 5),General and Operations Managers,Direct administrative activities directly related to making products or providing services.,Incumbent,4.01,67,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+BLS,General and Operations Managers,Employment,,"3,599,000",,2025,,,https://www.onetonline.org/link/summary/11-1021.00
+BLS,General and Operations Managers,Annual openings,,"285,000",,2025-35,,,https://www.onetonline.org/link/summary/11-1021.00
+BLS,General and Operations Managers,Annual median,,"$105,770",,2025,,,https://www.onetonline.org/link/summary/11-1021.00
+Annual pay,General and Operations Managers,Arizona,25th,"$63,040",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=AZ
+Annual pay,General and Operations Managers,Arizona,Median,"$94,800",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=AZ
+Annual pay,General and Operations Managers,Arizona,75th,"$149,550",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=AZ
+Annual pay,General and Operations Managers,Ohio,25th,"$62,880",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=OH
+Annual pay,General and Operations Managers,Ohio,Median,"$97,700",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=OH
+Annual pay,General and Operations Managers,Ohio,75th,"$153,310",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=OH
+Annual pay,General and Operations Managers,Florida,25th,"$68,400",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=FL
+Annual pay,General and Operations Managers,Florida,Median,"$101,580",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=FL
+Annual pay,General and Operations Managers,Florida,75th,"$158,340",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=FL
+Annual pay,General and Operations Managers,North Carolina,25th,"$66,800",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NC
+Annual pay,General and Operations Managers,North Carolina,Median,"$101,950",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NC
+Annual pay,General and Operations Managers,North Carolina,75th,"$162,170",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NC
+Annual pay,General and Operations Managers,Pennsylvania,25th,"$72,580",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=PA
+Annual pay,General and Operations Managers,Pennsylvania,Median,"$103,130",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=PA
+Annual pay,General and Operations Managers,Pennsylvania,75th,"$158,800",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=PA
+Annual pay,General and Operations Managers,Texas,25th,"$64,470",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=TX
+Annual pay,General and Operations Managers,Texas,Median,"$103,230",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=TX
+Annual pay,General and Operations Managers,Texas,75th,"$168,510",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=TX
+Annual pay,General and Operations Managers,Illinois,25th,"$72,300",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=IL
+Annual pay,General and Operations Managers,Illinois,Median,"$103,570",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=IL
+Annual pay,General and Operations Managers,Illinois,75th,"$167,980",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=IL
+Annual pay,General and Operations Managers,Georgia,25th,"$68,000",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=GA
+Annual pay,General and Operations Managers,Georgia,Median,"$103,730",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=GA
+Annual pay,General and Operations Managers,Georgia,75th,"$165,100",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=GA
+Annual pay,General and Operations Managers,California,25th,"$81,620",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CA
+Annual pay,General and Operations Managers,California,Median,"$124,390",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CA
+Annual pay,General and Operations Managers,California,75th,"$186,230",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CA
+Annual pay,General and Operations Managers,New York,25th,"$85,770",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NY
+Annual pay,General and Operations Managers,New York,Median,"$130,860",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NY
+Annual pay,General and Operations Managers,New York,75th,"$209,110",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=NY
+Annual pay,General and Operations Managers,Colorado,25th,"$91,180",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CO
+Annual pay,General and Operations Managers,Colorado,Median,"$131,840",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CO
+Annual pay,General and Operations Managers,Colorado,75th,"$195,190",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=CO
+Annual pay,General and Operations Managers,Washington,25th,"$101,030",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=WA
+Annual pay,General and Operations Managers,Washington,Median,"$133,750",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=WA
+Annual pay,General and Operations Managers,Washington,75th,"$188,290",,2025,,,https://www.onetonline.org/link/localwages/11-1021.00?st=WA
