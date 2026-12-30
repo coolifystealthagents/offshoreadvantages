@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/advantages-of-outsourcing-hr.before.md",
+  "before_sha256": "54618650764d587b81bf8959d7783da2b51165bfa33a086834e6f82e4d31e0c7",
+  "audit_path": "publishing/humanizer/advantages-of-outsourcing-hr.audit.md",
+  "final_sha256": "fa7d53c3d28e4cab48cfc7c9c11f76b0bf64e1cdd6bc25c8e430e1277ac2555c",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "advantages of outsourcing hr",
+    "Key takeaways",
+    "Overview of HR Outsourcing",
+    "Key Advantages of Outsourcing HR Functions",
+    "How Outsourcing Improves Employee Retention",
+    "Impact on Business Growth and Efficiency",
+    "Common HR Services Outsourced",
+    "Considerations When Choosing HR Outsourcing Partners",
+    "Common questions",
+    "What HR functions can be outsourced?",
+    "How does outsourcing HR improve retention?",
+    "Is HR outsourcing safe for private data?",
+    "How should a firm start with an HR partner?",
+    "What are the downsides of HR outsourcing?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
