@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/difference-between-offshore-and-outsourcing.before.md",
+  "before_sha256": "ae7b7042d7051b07d58a98ef9cffb2f5c18b858023e80ab20d03a2026bcdff41",
+  "audit_path": "publishing/humanizer/difference-between-offshore-and-outsourcing.audit.md",
+  "final_sha256": "847d32019ca07ed670fe2aee37f7b85ac5cc88cca5aced1ba1b0a0eb3dd90a79",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "difference between offshore and outsourcing",
+    "Key takeaways",
+    "Defining Outsourcing and Offshoring",
+    "Key Differences Between Outsourcing and Offshoring",
+    "Advantages and Disadvantages of Each Approach",
+    "When to Choose Outsourcing vs Offshoring",
+    "Impact on Business Operations and Costs",
+    "Case Studies Illustrating Both Strategies",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
